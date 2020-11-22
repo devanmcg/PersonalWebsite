@@ -1,1273 +1,978 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
+<html>
+<head>
 	<meta name="generator" content="Hugo 0.74.3" />
-    <title>Devan Allen McGranahan</title>
-    
-    
-      
-      
-        
-      
-    
-    <meta name="description" content="Portfolio and personal blog of John Doe." />
-    
-    <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta charset="utf-8" />
+  <title>Devan Allen McGranahan</title>
 
+  <!-- mobile responsive meta -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
 
-<link rel="stylesheet" href="/assets/css/bootstrap.min.css"/>
-<link rel="stylesheet" href="/assets/css/layouts/main.css"/>
-<link rel="stylesheet" href="/assets/css/style.css"/>
-<link rel="stylesheet" href="/assets/css/navigators/navbar.css"/>
+  <!-- Slick Carousel -->
+  <link rel="stylesheet" href="/plugins/slick/slick.css" />
+  <link rel="stylesheet" href="/plugins/slick/slick-theme.css" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="/plugins/font-awesome/css/font-awesome.min.css" />
 
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="/plugins/magnafic-popup/magnific-popup.css" />
 
-<link href="https://fonts.googleapis.com/css2?family=Muli:wght@300;400;500;600" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css" />
-
-
-<link rel="icon" type="image/png" href="/assets/images/favicon.png" />
-
-
-<link rel="stylesheet" href="/assets/css/style.css"/>
-
-    <link rel="stylesheet" href="/assets/css/sections/home.css"/>
-    <link rel="stylesheet" href="/assets/css/sections/about.css"/>
-    <link rel="stylesheet" href="/assets/css/sections/skills.css"/>
-    <link rel="stylesheet" href="/assets/css/sections/experiences.css"/>
-    <link rel="stylesheet" href="/assets/css/sections/projects.css"/>
-    <link rel="stylesheet" href="/assets/css/sections/recent-posts.css"/>
-    <link rel="stylesheet" href="/assets/css/sections/achievements.css"/>
-
-    
-    
-  </head>
-  <body data-spy="scroll" data-target="#top-navbar" data-offset="100">
-
-    
-
-
-
-
-
-
+  <!-- Stylesheets -->
   
+  <link href="/scss/style.min.css" rel="stylesheet" />
 
+  <!--Favicon-->
+  <link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon" />
+  <link rel="icon" href="/images/favicon.png" type="image/x-icon" />
+  
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=YOUR%20GOOGLE%20ANALYTICS%20CODE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
 
-<nav class="navbar navbar-expand-xl top-navbar initial-navbar" id="top-navbar">
+    gtag('config', 'YOUR GOOGLE ANALYTICS CODE');
+  </script>
+  
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top">
   <div class="container">
-    <a class="navbar-brand" href="/">
-      <img src="/assets/images/inverted-logo.png" id="logo">Devan Allen McGranahan</a>
-    <button
-      class="navbar-toggler navbar-dark"
-      id="navbar-toggler"
-      type="button"
-      data-toggle="collapse"
-      data-target="#top-nav-items"
-    >
+    <a href="/" class="navbar-brand">
+      <img src="/images/site-navigation/logo.png" alt="site-logo">
+    </a>
+    <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#navbarCollapse">
+      <span class="navbar-toggler-icon"></span>
+      <span class="navbar-toggler-icon"></span>
       <span class="navbar-toggler-icon"></span>
     </button>
 
-    <div class="collapse navbar-collapse" id="top-nav-items">
-      <ul class="navbar-nav ml-auto">
+    <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+      <ul class="nav navbar-nav main-navigation my-0 mx-auto">
+        
+        
         <li class="nav-item">
-          <a class="nav-link" href="#home">Home</a>
+          <a href="/#home"
+            class="nav-link text-dark text-sm-center p-2 scroll">Home</a>
         </li>
         
-          
-            
-              
-              
-                
-              
-              <li class="nav-item">
-                <a class="nav-link" href="#about">About</a>
-              </li>
-            
-            
-              
-              
-                
-              
-              <li class="nav-item">
-                <a class="nav-link" href="#skills">Skills</a>
-              </li>
-            
-            
-              
-              
-                
-              
-              <li class="nav-item">
-                <a class="nav-link" href="#experiences">Experiences</a>
-              </li>
-            
-            
-              
-              
-                
-              
-              <li class="nav-item">
-                <a class="nav-link" href="#projects">Projects</a>
-              </li>
-            
-            
-              
-              
-                
-              
-              <li class="nav-item">
-                <a class="nav-link" href="#recent-posts">Recent Posts</a>
-              </li>
-            
-            
-              
-              
-                
-              
-              <li class="nav-item">
-                <a class="nav-link" href="#achievements">Achievements</a>
-              </li>
-            
+        <li class="nav-item">
+          <a href="/#about"
+            class="nav-link text-dark text-sm-center p-2 scroll">About</a>
+        </li>
         
+        <li class="nav-item">
+          <a href="/#service"
+            class="nav-link text-dark text-sm-center p-2 scroll">Service</a>
+        </li>
         
+        <li class="nav-item">
+          <a href="/#portfolio"
+            class="nav-link text-dark text-sm-center p-2 scroll">Work</a>
+        </li>
         
+        <li class="nav-item">
+          <a href="/#resume"
+            class="nav-link text-dark text-sm-center p-2 scroll">Resume</a>
+        </li>
         
+        <li class="nav-item">
+          <a href="/#blog"
+            class="nav-link text-dark text-sm-center p-2 scroll">Blog</a>
+        </li>
         
-          <li class="nav-item">
-            <a class="nav-link" href="https://toha-guides.netlify.app/posts/">Docs</a>
-          </li>
-        
+        <li class="nav-item">
+          <a href="/#contact"
+            class="nav-link text-dark text-sm-center p-2 scroll">Contact</a>
+        </li>
         
       </ul>
+      <div class="navbar-nav">
+        <a href="/contact" class="btn btn-primary btn-zoom hire_button">Hire Me Now</a>
+      </div>
     </div>
   </div>
-  
-  <img src="/assets/images/main-logo.png" class="d-none" id="main-logo">
-  <img src="/assets/images/inverted-logo.png" class="d-none" id="inverted-logo">
 </nav>
-
-
-  
-
-
-
-
-  
-
-
-
-
-  
-
-
-
-
-
-
-
-  
-
-
-<div class="container-fluid home" id="home">
-  <div
-    class="background container-fluid"
-    style="background-image: url('/assets/images/default-background.jpg');"
-  ></div>
-  <div class="container content text-center">
-    <img src="/images/author/john.png"
-      class="rounded-circle mx-auto d-block img-fluid"
-    />
-    <h1 class="greeting"> Hi, I am John</h1>
-    <div class="typing-carousel">
-      <span id="ityped" class="ityped"></span>
-      <span class="ityped-cursor"></span>
-    </div>
-    <ul id="typing-carousel-data">
-      
-        
-          <li>I am a Developer</li>
-        
-          <li>I am a Devops</li>
-        
-          <li>I love servers</li>
-        
-          <li>I work on open-source projects</li>
-        
-          <li>I love to work with some fun projects</li>
-        
-      
-    </ul>
+  <div id="content">
     
-      
-        
-        
-          
-        
-        <a href="#about"><i class="arrow bounce fa fa-chevron-down"></i></a>
-      
-    
+
+
+
+<section class="hero" id="home">
+  <div class="hero_background-svg">
+    <svg viewBox="0 0 1437 1180">
+      <path fill="#f1f6f9" d="M0 0h1377l60 1010a120 120 0 01-120 120L0 1180z" data-name="Path 1350" />
+    </svg>
   </div>
-</div>
-
-    
-    
-      
-    
-
-    
-      
-      
-        
-          <div class="container-fluid section-holder d-flex bg-white">
-            
-
-  
-
-
-
-
-  
-
-
-<div class="container anchor p-lg-5 about-section" id="about">
-  <div class="row pt-sm-2 pt-md-4 align-self-center">
-    
-    <div class="col-sm-6">
-      <h3 class="p-1">John Doe</h3>
-      
-      <h5 class="p-1">
-        Software Engineer
-        
-        at <a href="https://www.example.com">Example Co.</a>
-        
-      </h5>
-      
-      <p class="p-1 text-justify">
-        I am a passionate software engineer with x years of working experience. I built OSS tools for <a href="https://kubernetes.io/">Kubernetes</a> using GO. My tools help people to deploy their workloads in Kubernetes. Sometimes, I work on some fun projects such as writing a theme, etc.
-      </p>
-      <div class="text-container ml-auto">
-        <ul class="social-link d-flex">
-          
-          <li>
-            
-              <a href="mailto:example@gmail.com" target="/"><i class="fas fa-envelope"></i></a>
-            
-          </li>
-          
-          <li>
-            
-              <a href="https://www.github.com/example" target="/"><i class="fab fa-github"></i></a>
-            
-          </li>
-          
-          <li>
-            
-              <a href="#" target="/"><i class="fab fa-stack-overflow"></i></a>
-            
-          </li>
-          
-          <li>
-            
-              <a href="#" target="/"><i class="fab fa-linkedin"></i></a>
-            
-          </li>
-          
-          <li>
-            
-              <a href="#" target="/"><i class="fab fa-twitter"></i></a>
-            
-          </li>
-          
-          <li>
-            
-              <a href="#" target="/"><i class="fab fa-facebook"></i></a>
-            
-          </li>
-          
-        </ul>
-      </div>
-      
-      <a href="/files/resume.pdf" target="#"
-        ><button class="btn btn-dark">My resume</button></a
-      >
-      
-    </div>
-    
-    <div class="col-sm-6 pt-5 pl-md-4 pl-sm-3 pt-sm-0">
-      <div class="row">
-        
-          <div class="col-6 col-lg-4 p-2">
-  
-  
-  <div class="circular-progress blue">
-    <span class="circular-progress-left">
-      <span
-        class="circular-progress-bar circular-progress-percentage-85"
-        
-      ></span>
-    </span>
-    <span class="circular-progress-right">
-      <span
-      class="circular-progress-bar"
-      
-      ></span>
-    </span>
-    <div class="circular-progress-value">Leadership</div>
+  <div class="hero_footer-svg">
+    <img src="images/hero/figure-svg.svg" alt="" />
   </div>
-</div>
-
-        
-          <div class="col-6 col-lg-4 p-2">
-  
-  
-  <div class="circular-progress yellow">
-    <span class="circular-progress-left">
-      <span
-        class="circular-progress-bar circular-progress-percentage-90"
-        
-      ></span>
-    </span>
-    <span class="circular-progress-right">
-      <span
-      class="circular-progress-bar"
-      
-      ></span>
-    </span>
-    <div class="circular-progress-value">Team Work</div>
-  </div>
-</div>
-
-        
-          <div class="col-6 col-lg-4 p-2">
-  
-  
-  <div class="circular-progress pink">
-    <span class="circular-progress-left">
-      <span
-        class="circular-progress-bar circular-progress-percentage-85"
-        
-      ></span>
-    </span>
-    <span class="circular-progress-right">
-      <span
-      class="circular-progress-bar"
-      
-      ></span>
-    </span>
-    <div class="circular-progress-value">Communication</div>
-  </div>
-</div>
-
-        
-          <div class="col-6 col-lg-4 p-2">
-  
-  
-  <div class="circular-progress green">
-    <span class="circular-progress-left">
-      <span
-        class="circular-progress-bar circular-progress-percentage-85"
-        
-      ></span>
-    </span>
-    <span class="circular-progress-right">
-      <span
-      class="circular-progress-bar"
-      
-      ></span>
-    </span>
-    <div class="circular-progress-value">Hard Working</div>
-  </div>
-</div>
-
-        
-          <div class="col-6 col-lg-4 p-2">
-  
-  
-  <div class="circular-progress sky">
-    <span class="circular-progress-left">
-      <span
-        class="circular-progress-bar circular-progress-percentage-85"
-        
-      ></span>
-    </span>
-    <span class="circular-progress-right">
-      <span
-      class="circular-progress-bar"
-      
-      ></span>
-    </span>
-    <div class="circular-progress-value">Fast Learner</div>
-  </div>
-</div>
-
-        
-          <div class="col-6 col-lg-4 p-2">
-  
-  
-  <div class="circular-progress orange">
-    <span class="circular-progress-left">
-      <span
-        class="circular-progress-bar circular-progress-percentage-85"
-        
-      ></span>
-    </span>
-    <span class="circular-progress-right">
-      <span
-      class="circular-progress-bar"
-      
-      ></span>
-    </span>
-    <div class="circular-progress-value">Problem Solving</div>
-  </div>
-</div>
-
-        
-      </div>
-    </div>
-  </div>
-</div>
-
-          </div>
-          
-          
-            
-          
-        
-      
-        
-          <div class="container-fluid section-holder d-flex bg-dimmed">
-            
-
-  
-
-
-<div class="container-fluid anchor pb-5 skills-section" id="skills">
-  
-    <h1 class="text-center">Skills</h1>
-  
-  <div class="container d-flex-block">
-    <div class="row" id="primary-skills">
-      
-        <div class="col-xs-12 col-sm-6 col-lg-4 pt-2">
-  <a class="skill-card-link" href="https://kubernetes.io/">
-    <div class="card">
-      <div class="card-head d-flex">
-        
-        <img class="card-img-xs" src="/images/sections/skills/kubernetes.png" alt="Kubernetes" />
-        
-        <h5 class="card-title">Kubernetes</h5>
-      </div>
-      <div class="card-body">
-        <p class="card-text">Capable of deploying, managing application on Kubernetes. Experienced in writing Kubernetes controllers for CRDs.</p>
-      </div>
-    </div>
-  </a>
-</div>
-
-      
-        <div class="col-xs-12 col-sm-6 col-lg-4 pt-2">
-  <a class="skill-card-link" href="https://golang.org/">
-    <div class="card">
-      <div class="card-head d-flex">
-        
-        <img class="card-img-xs" src="/images/sections/skills/go.png" alt="Go Development" />
-        
-        <h5 class="card-title">Go Development</h5>
-      </div>
-      <div class="card-body">
-        <p class="card-text">Using as the main language for professional development. Capable of writing scalable, testable, and maintainable program.</p>
-      </div>
-    </div>
-  </a>
-</div>
-
-      
-        <div class="col-xs-12 col-sm-6 col-lg-4 pt-2">
-  <a class="skill-card-link" href="#">
-    <div class="card">
-      <div class="card-head d-flex">
-        
-        <img class="card-img-xs" src="/images/sections/skills/cloud.png" alt="Cloud Computing" />
-        
-        <h5 class="card-title">Cloud Computing</h5>
-      </div>
-      <div class="card-body">
-        <p class="card-text">Worked with most of the major clouds such as GCP, AWS, Azure etc.</p>
-      </div>
-    </div>
-  </a>
-</div>
-
-      
-        <div class="col-xs-12 col-sm-6 col-lg-4 pt-2">
-  <a class="skill-card-link" href="https://www.docker.com/">
-    <div class="card">
-      <div class="card-head d-flex">
-        
-        <img class="card-img-xs" src="/images/sections/skills/docker.svg" alt="Docker" />
-        
-        <h5 class="card-title">Docker</h5>
-      </div>
-      <div class="card-body">
-        <p class="card-text">Write most of the programs as dockerized container. Experienced with multi-stage, multi-arch build process.</p>
-      </div>
-    </div>
-  </a>
-</div>
-
-      
-        <div class="col-xs-12 col-sm-6 col-lg-4 pt-2">
-  <a class="skill-card-link" href="https://prometheus.io/">
-    <div class="card">
-      <div class="card-head d-flex">
-        
-        <img class="card-img-xs" src="/images/sections/skills/prometheus.png" alt="Prometheus" />
-        
-        <h5 class="card-title">Prometheus</h5>
-      </div>
-      <div class="card-body">
-        <p class="card-text">Capable of setup, configure Prometheus metrics. Experienced with PromQL, AlertManager. Also, experienced with writing metric exporters.</p>
-      </div>
-    </div>
-  </a>
-</div>
-
-      
-        <div class="col-xs-12 col-sm-6 col-lg-4 pt-2">
-  <a class="skill-card-link" href="#">
-    <div class="card">
-      <div class="card-head d-flex">
-        
-        <img class="card-img-xs" src="/images/sections/skills/linux.png" alt="Linux" />
-        
-        <h5 class="card-title">Linux</h5>
-      </div>
-      <div class="card-body">
-        <p class="card-text">Using as the main operating system. Capable of writing bash/shell scripts.</p>
-      </div>
-    </div>
-  </a>
-</div>
-
-      
-        <div class="col-xs-12 col-sm-6 col-lg-4 pt-2">
-  <a class="skill-card-link" href="https://git-scm.com/">
-    <div class="card">
-      <div class="card-head d-flex">
-        
-        <img class="card-img-xs" src="/images/sections/skills/git.png" alt="Git" />
-        
-        <h5 class="card-title">Git</h5>
-      </div>
-      <div class="card-body">
-        <p class="card-text">Experienced with git-based development. Mostly, use Github. Also, have experience in working with GitLab.</p>
-      </div>
-    </div>
-  </a>
-</div>
-
-      
-        <div class="col-xs-12 col-sm-6 col-lg-4 pt-2">
-  <a class="skill-card-link" href="#">
-    <div class="card">
-      <div class="card-head d-flex">
-        
-        <img class="card-img-xs" src="/images/sections/skills/c&#43;&#43;.png" alt="C&#43;&#43;" />
-        
-        <h5 class="card-title">C&#43;&#43;</h5>
-      </div>
-      <div class="card-body">
-        <p class="card-text">Know basic C/C++ programming. Used for contest programming and problem solving.</p>
-      </div>
-    </div>
-  </a>
-</div>
-
-      
-    </div>
-  </div>
-</div>
-
-          </div>
-          
-          
-            
-          
-        
-      
-        
-          <div class="container-fluid section-holder d-flex bg-white">
-            
-
-  
-
-
-<div class="container-fluid anchor pb-5 experiences-section" id="experiences">
-  
-    <h1 class="text-center">Experiences</h1>
-  
-
-  <div class="container timeline text-justify">
-   
-   
-     
-       <div class="row align-items-center  d-flex">
-         <div class="col-1 col-lg-2 text-center vertical-line d-inline-flex justify-content-center">
-  <div class="circle font-weight-bold">1</div>
-</div>
-
-         
-  <div class="col-10 col-lg-8">
-    <div class="experience-entry-heading">
-        
-        <h5><a href=https://www.example.com>Example Co.</a></h5>
-
-        
-        
-        
-        <p class="text-muted">
-            Nov 2017 - Present,
-            Dhaka Branch
-        </p>
-        
-        <p>Example Co. is a widely recognized company for cloud-native development. It builds tools for Kubernetes.</p>
-    </div>
-    
-    <div class="positions">
-    
-        <h6 class="designation">Senior Software Engineer</h6>
-        <p class="text-muted">Nov 2019 -  Present </p>
-        
-        <ul class="justify-content-around">
-        
-            <li>Design and develop XYZ tool for ABC task</li>
-        
-            <li>Design, develop and manage disaster recovery tool <a href="https://www.example.com">Xtool</a> that backup Kubernetes volumes, databases, and cluster&rsquo;s resource definition.</li>
-        
-            <li>Lead backend team.</li>
-        
-        </ul>
-    
-        <h6 class="designation">Junior Software Engineer</h6>
-        <p class="text-muted">Nov 2017 -  Oct 2019 </p>
-        
-        <ul class="justify-content-around">
-        
-            <li>Implement and test xyz feature for abc tool.</li>
-        
-            <li>Support client for abc tool.</li>
-        
-            <li>Learn k,d,w technology for xyz.</li>
-        
-        </ul>
-    
-    </div>
-</div>
-
-
-
-       </div>
-     
-     
-       <div class="row horizontal-line">
-  <div class="col-1 col-lg-2 timeline-side-div">
-    <div class="corner"></div>
-  </div>
-  <div class="col-10 col-lg-8">
-    <hr />
-  </div>
-  <div class="col-1 col-lg-2 timeline-side-div">
-    <div class="corner"></div>
-  </div>
-</div>
-
-     
-   
-     
-       <div class="row align-items-center justify-content-end d-flex">
-         
-  <div class="col-10 col-lg-8">
-    <div class="experience-entry-heading">
-        
-        
-        <h5>Software Engineer</h5>
-        <h6><a href=https://www.preexample.com>PreExample Co.</a></h6>
-        
-        <p class="text-muted">March 2016 - May 2017,
-            Nowhere
-        </p>
-    </div>
-    
-    <p>PreExample Co. is a gateway company to enter into Example co. So, nothing special here.</p>
-    
-    <h6 class="text-muted">Responsibilities:</h6>
-    <ul class="justify-content-around">
-    
-        <li>Write lots of example codes.</li>
-    
-        <li>Read lots of examples.</li>
-    
-        <li>See lots of example videos.</li>
-    
-    </ul>
-</div>
-
-
-
-         <div class="col-1 col-lg-2 text-center vertical-line d-inline-flex justify-content-center">
-  <div class="circle font-weight-bold">2</div>
-</div>
-
-       </div>
-     
-     
-       <div class="row horizontal-line">
-  <div class="col-1 col-lg-2 timeline-side-div">
-    <div class="corner"></div>
-  </div>
-  <div class="col-10 col-lg-8">
-    <hr />
-  </div>
-  <div class="col-1 col-lg-2 timeline-side-div">
-    <div class="corner"></div>
-  </div>
-</div>
-
-     
-   
-     
-       <div class="row align-items-center  d-flex">
-         <div class="col-1 col-lg-2 text-center vertical-line d-inline-flex justify-content-center">
-  <div class="circle font-weight-bold">3</div>
-</div>
-
-         
-  <div class="col-10 col-lg-8">
-    <div class="experience-entry-heading">
-        
-        
-        <h5>Intern</h5>
-        <h6><a href=https://www.intern.com>Intern Counting Company (ICC).</a></h6>
-        
-        <p class="text-muted">Jun 2015 - Jan 2016,
-            Intern Land
-        </p>
-    </div>
-    
-    <p>Intern counting Company (ICC) is responsible for counting worldwide intern Engineers.</p>
-    
-    <h6 class="text-muted">Responsibilities:</h6>
-    <ul class="justify-content-around">
-    
-        <li>Count lost of interns.</li>
-    
-        <li>Count more interns.</li>
-    
-        <li>Count me as an intern.</li>
-    
-    </ul>
-</div>
-
-
-
-       </div>
-     
-     
-   
-  </div>
-</div>
-
-          </div>
-          
-          
-            
-          
-        
-      
-        
-          <div class="container-fluid section-holder d-flex bg-dimmed">
-            
-
-  
-
-
-<div class="container-fluid anchor pb-5 projects-section" id="projects">
-  
-    <h1 class="text-center">Projects</h1>
-  
-  <div class="container ml-auto text-center">
-    <div class="btn-group flex-wrap" role="group" id="project-filter-buttons">
-      
-      <button type="button" class="btn btn-dark" data-filter="all">
-        All
-      </button>
-      
-      <button type="button" class="btn btn-dark" data-filter="professional">
-        Professional
-      </button>
-      
-      <button type="button" class="btn btn-dark" data-filter="academic">
-        Academic
-      </button>
-      
-      <button type="button" class="btn btn-dark" data-filter="hobby">
-        Hobby
-      </button>
-      
-    </div>
-  </div>
-  <div class="container filtr-projects">
-    <div class="row" id="project-card-holder">
-      
-        <div
-  class="col-sm-12 col-md-6 col-lg-4 p-2 filtr-item"
-  data-category='all, professional,kubernetes,cloud'
->
-  <div class="card mt-1">
-    <div class="card">
-      <a class="card-header" href="https://github.com/kubernetes/kubernetes">
-        <div>
-          <div class="d-flex">
-            
-            <img class="card-img-xs" src="/images/sections/projects/kubernetes.png" alt="Kubernetes" />
-            
-            <h5 class="card-title mb-0">Kubernetes</h5>
-          </div>
-          <div class="sub-title">
-            <span>Contributor</span>
-            <span>March 2018 - Present</span>
-          </div>
-        </div>
-      </a>
-      <div class="card-body text-justify pt-1 pb-1">
-        <p>Production-Grade Container Scheduling and Management.</p>
-        <span class="float-right">
-          
-          <a
-            class="github-button-inactive"
-            href="https://github.com/kubernetes/kubernetes"
-            data-icon="octicon-standard"
-            data-show-count="true"
-            aria-label="Star Kubernetes"
-            >Star</a
-          >
-          
-        </span>
-      </div>
-    </div>
-  </div>
-</div>
-
-      
-        <div
-  class="col-sm-12 col-md-6 col-lg-4 p-2 filtr-item"
-  data-category='all, professional,machine-learning,academic'
->
-  <div class="card mt-1">
-    <div class="card">
-      <a class="card-header" href="https://github.com/tensorflow/tensorflow">
-        <div>
-          <div class="d-flex">
-            
-            <img class="card-img-xs" src="/images/sections/projects/tensorflow.png" alt="Tensorflow" />
-            
-            <h5 class="card-title mb-0">Tensorflow</h5>
-          </div>
-          <div class="sub-title">
-            <span>Developer</span>
-            <span>Jun 2018 - Present</span>
-          </div>
-        </div>
-      </a>
-      <div class="card-body text-justify pt-1 pb-1">
-        <p>An Open Source Machine Learning Framework for Everyone.</p>
-        <span class="float-right">
-          
-          <a
-            class="github-button-inactive"
-            href="https://github.com/tensorflow/tensorflow"
-            data-icon="octicon-standard"
-            data-show-count="true"
-            aria-label="Star Tensorflow"
-            >Star</a
-          >
-          
-        </span>
-      </div>
-    </div>
-  </div>
-</div>
-
-      
-        <div
-  class="col-sm-12 col-md-6 col-lg-4 p-2 filtr-item"
-  data-category='all, academic,iot'
->
-  <div class="card mt-1">
-    <div class="card">
-      <a class="card-header" href="https://www.example.com">
-        <div>
-          <div class="d-flex">
-            
-            <h5 class="card-title mb-0">A sample academic paper</h5>
-          </div>
-          <div class="sub-title">
-            <span>Team Lead</span>
-            <span>Jan 2017 - Nov 2017</span>
-          </div>
-        </div>
-      </a>
-      <div class="card-body text-justify pt-1 pb-1">
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente eius reprehenderit animi suscipit autem eligendi esse amet aliquid error eum. Accusantium distinctio soluta aliquid quas placeat modi suscipit eligendi nisi.</p>
-        <span class="float-right">
-          
-          <a
-            class="btn btn-outline-info btn-sm mb-2"
-            href="https://www.example.com"
-            target="#"
-            >Details</a
-          >
-          
-        </span>
-      </div>
-    </div>
-  </div>
-</div>
-
-      
-        <div
-  class="col-sm-12 col-md-6 col-lg-4 p-2 filtr-item"
-  data-category='all, hobby,fun'
->
-  <div class="card mt-1">
-    <div class="card">
-      <a class="card-header" href="https://github.com/kelseyhightower/nocode">
-        <div>
-          <div class="d-flex">
-            
-            <img class="card-img-xs" src="/images/sections/projects/no-code.png" alt="Nocode" />
-            
-            <h5 class="card-title mb-0">Nocode</h5>
-          </div>
-          <div class="sub-title">
-            <span>Nothing</span>
-            <span>Oct 2019 - Dec 2019</span>
-          </div>
-        </div>
-      </a>
-      <div class="card-body text-justify pt-1 pb-1">
-        <p>The best way to write secure and reliable applications. Write nothing; deploy nowhere.</p>
-        <span class="float-right">
-          
-          <a
-            class="github-button-inactive"
-            href="https://github.com/kelseyhightower/nocode"
-            data-icon="octicon-standard"
-            data-show-count="true"
-            aria-label="Star Nocode"
-            >Star</a
-          >
-          
-        </span>
-      </div>
-    </div>
-  </div>
-</div>
-
-      
-        <div
-  class="col-sm-12 col-md-6 col-lg-4 p-2 filtr-item"
-  data-category='all, hobby,hugo,theme,professional'
->
-  <div class="card mt-1">
-    <div class="card">
-      <a class="card-header" href="https://github.com/hossainemruz/toha">
-        <div>
-          <div class="d-flex">
-            
-            <img class="card-img-xs" src="/images/sections/projects/toha.png" alt="Toha" />
-            
-            <h5 class="card-title mb-0">Toha</h5>
-          </div>
-          <div class="sub-title">
-            <span>Owner</span>
-            <span>Jun 2019 - Present</span>
-          </div>
-        </div>
-      </a>
-      <div class="card-body text-justify pt-1 pb-1">
-        <p>A Hugo theme for personal portfolio.</p>
-        <span class="float-right">
-          
-          <a
-            class="github-button-inactive"
-            href="https://github.com/hossainemruz/toha"
-            data-icon="octicon-standard"
-            data-show-count="true"
-            aria-label="Star Toha"
-            >Star</a
-          >
-          
-        </span>
-      </div>
-    </div>
-  </div>
-</div>
-
-      
-    </div>
-  </div>
-</div>
-
-          </div>
-          
-          
-            
-          
-        
-      
-        
-          <div class="container-fluid section-holder d-flex bg-white">
-            
-
-  
-
-
-<div class="container-fluid anchor pb-5 recent-posts-section" id="recent-posts">
-  
-    <h1 class="text-center">Recent Posts</h1>
-  
   <div class="container">
-    <div class="row" id="recent-post-cards">
-      
-    </div>
-  </div>
-</div>
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <div class="hero_content">
+          <div class="hero_blob">
+            <svg viewBox="0 0 550 550">
+              <defs>
+                <linearGradient id="a" x1=".069" x2=".753" y1=".116" y2=".858" gradientUnits="objectBoundingBox">
+                  <stop offset="0" stop-color="#fff" />
+                  <stop offset="1" stop-color="#fff" stop-opacity=".012" />
+                </linearGradient>
+              </defs>
+              <g data-name="blob-shape (3)">
+                <path class="blob" fill="url(#a)"
+                  d="M455.4 151.1c43.1 36.7 73.4 92.8 60.8 136.3-12.7 43.5-68.1 74.4-111.3 119.4-43.1 45-74 104.1-109.8 109-35.9 5-76.7-44.2-111.8-89.2-35.2-45-64.7-85.8-70.8-132.6-6-46.8 11.6-99.6 46.7-136.3 35.2-36.6 88-57.2 142.4-58.8 54.5-1.7 110.6 15.6 153.8 52.2z" />
+              </g>
+            </svg>
+          </div>
+          <div class="mb-5">
+            <span class="top-title pre-line">Hello, I am Natasha</span>
+            <h1 id="i-am-here-for-your-personal-business">I am here for your personal business</h1>
+<p>Enjoy team diversity and increase their networks among others people in various fields by
+          </div>
+          <a type="button" class="btn btn-lg btn-primary btn-zoom"
+            href="/contact">Contact me</a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="hero_figure">
+          <div class="figure-svg">
+            <img src="images/hero/figure-svg.svg" alt="figure-svg" />
+          </div>
+          <img src="/images/hero/2960351.jpg" alt="hero-image" style='
+                  -webkit-mask: url(/images/hero/hero-mask-svg.png);
+                  -webkit-mask-repeat: no-repeat;
+                  -webkit-mask-size: contain;
+                  -webkit-mask-position: center center;
+                ' />
 
+          
+          <div class="hero_figure-popup">
+            <div class="thumb">
+              <img src="images/hero/popup-thumb.png" alt="popup" />
+            </div>
+
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" type="button" class="popup-button text-center big">
+              <svg xmlns="http://www.w3.org/2000/svg" width="21" height="24" viewBox="0 0 21 24">
+                <path d="M17.961 10.264a2 2 0 010 3.473L2.992 22.29A2 2 0 010 20.554V3.446A2 2 0 012.992 1.71z"
+                  data-name="Polygon 4" />
+              </svg>
+            </a>
           </div>
           
-          
-            
-          
-        
-      
-        
-          <div class="container-fluid section-holder d-flex bg-dimmed">
-            
-
-  
-
-
-<div class="container-fluid anchor pb-5 achievements-section" id="achievements">
-  
-    <h1 class="text-center">Achievements</h1>
-  
-  <div class="container">
-    <div class="row" id="gallery">
+        </div>
+      </div>
     </div>
   </div>
-  
-  <div class="d-none" id="achievements-holder">
-    
-      <div
-  class="achievement-entry text-center"
-  style="background-image: url('/images/sections/achievements/presenter.jpg');"
->
-  <i class="fas fa-search-plus" id="enlarge-icon"></i>
-  <h4 class="title" id="achievement-title">Best Presenter</h4>
-  <div class="caption hidden col-lg-6 text-left" id="caption">
-    <h4>Best Presenter</h4>
-    <p>Best presenter in the 2020 XYZ conference.</p>
-  </div>
-</div>
+</section>
 
-    
-      <div
-  class="achievement-entry text-center"
-  style="background-image: url('/images/sections/achievements/sport.jpg');"
->
-  <i class="fas fa-search-plus" id="enlarge-icon"></i>
-  <h4 class="title" id="achievement-title">Champion</h4>
-  <div class="caption hidden col-lg-6 text-left" id="caption">
-    <h4>Champion</h4>
-    <p>Champion in cycling inter-city cycling championship 2020.</p>
-  </div>
-</div>
 
-    
-      <div
-  class="achievement-entry text-center"
-  style="background-image: url('/images/sections/achievements/graduation-cap.jpg');"
->
-  <i class="fas fa-search-plus" id="enlarge-icon"></i>
-  <h4 class="title" id="achievement-title">Graduation</h4>
-  <div class="caption hidden col-lg-6 text-left" id="caption">
-    <h4>Graduation</h4>
-    <p>Received Bachelor of Science (B.Sc.) in Computer Science and Engineer from XYZ University.</p>
-  </div>
-</div>
 
-    
-      <div
-  class="achievement-entry text-center"
-  style="background-image: url('/images/sections/achievements/woman-winner.jpg');"
->
-  <i class="fas fa-search-plus" id="enlarge-icon"></i>
-  <h4 class="title" id="achievement-title">Award Winner</h4>
-  <div class="caption hidden col-lg-6 text-left" id="caption">
-    <h4>Award Winner</h4>
-    <p>Wined best paper award at IEE Conference 2020.</p>
-  </div>
-</div>
 
-    
-  </div>
-</div>
 
+<section class="section about" id="about">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-lg-6 offset-lg-3">
+                <div class="about_header mb-5">
+                    <span class="top-title">About</span>
+                    <h2 id="about-me">About me</h2>
+<p>Enjoy team diversity and increase their networks among others people in various fields by provided.
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="about_content">
+                    <div class="about_content-thumb">
+                        <div class="about-svg">
+                            <img src="images/hero/figure-svg.svg" alt="figure-svg">
+                        </div>
+                        <div class="about_content-thumb-image">
+                            <img src="/images/about/about-img.jpg" alt="about-img"
+                                style='-webkit-mask: url(/images/about/about-mask-svg.svg); -webkit-mask-size: contain;'>
+                        </div>
+                    </div>
+                    <div class="about_content-inner">
+                        <div class="about_content-inner-blob">
+                            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                viewBox="0 0 600 600">
+                                <defs>
+                                    <linearGradient id="c" x1="0.929" y1="0.111" x2="0.263" y2="0.935"
+                                        gradientUnits="objectBoundingBox">
+                                        <stop offset="0" stop-color="#f1f6f9" />
+                                        <stop offset="1" stop-color="#f1f6f9" stop-opacity="0" />
+                                    </linearGradient>
+                                </defs>
+                                <g data-name="blob-shape (3)">
+                                    <path class="blob" fill="url(#c)"
+                                        d="M455.4 151.1c43.1 36.7 73.4 92.8 60.8 136.3-12.7 43.5-68.1 74.4-111.3 119.4-43.1 45-74 104.1-109.8 109-35.9 5-76.7-44.2-111.8-89.2-35.2-45-64.7-85.8-70.8-132.6-6-46.8 11.6-99.6 46.7-136.3 35.2-36.6 88-57.2 142.4-58.8 54.5-1.7 110.6 15.6 153.8 52.2z" />
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="mb-4 text-light">
+                            <h3 id="i-design-and-build-ultimate-things">I design and build ultimate things.</h3>
+<p>I love to work in User Experience &amp; User Interface designing. Because I love to solve the design problem and find easy and better solutions to solve it. I always try my best to make good user interface with the best user experience. I have been working as a Visual designer from.
+                        </div>
+                        <div>
+                            <a class="btn btn-primary mr-3 btn-zoom"
+                                href="/contact">Hire me</a>
+                            <a class="btn btn-outline-primary btn-zoom" href="/contact">
+                                Download CV </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<section class="section service" id="service">
+    <div class="service__background">
+        <svg viewBox="0 0 1283 1126">
+            <path fill="#f1f6f9" d="M100 0h1183v1126l-1183-80A100 100 0 010 946V100A100 100 0 01100 0z"
+                data-name="Path 1369" />
+        </svg>
+    </div>
+    <div class="service__background_shape">
+        <svg viewBox="0 0 550 550">
+            <defs>
+                <linearGradient id="b" x1="0.209" y1="0.085" x2="1.071" y2="1.164" gradientUnits="objectBoundingBox">
+                    <stop offset="0" stop-color="#f1f6f9" />
+                    <stop offset="1" stop-color="#f1f6f9" stop-opacity="0" />
+                </linearGradient>
+            </defs>
+            <g data-name="blob-shape (3)">
+                <path class="blob" fill="url(#b)"
+                    d="M455.4 151.1c43.1 36.7 73.4 92.8 60.8 136.3-12.7 43.5-68.1 74.4-111.3 119.4-43.1 45-74 104.1-109.8 109-35.9 5-76.7-44.2-111.8-89.2-35.2-45-64.7-85.8-70.8-132.6-6-46.8 11.6-99.6 46.7-136.3 35.2-36.6 88-57.2 142.4-58.8 54.5-1.7 110.6 15.6 153.8 52.2z" />
+            </g>
+        </svg>
+    </div>
+
+    <div class="service__background_pattern">
+        <img src="images/service/background-pattern.svg" alt="background-pattern">
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 col-md-12 col-sm-12">
+                <div class="service__header mb-5">
+                    <span class="top-title pre-line">Working Area</span>
+                    <h2 id="creative-services">Creative Services</h2>
+<p>Enjoy team diversity and increase their networks among others people in various fields by provided.
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <div class="service__slider">
+                    
+                    
+                    <div class="service__slider_item">
+                        <div class="service__slider_item-icon">
+                            <div class="icon-background">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="122.457" height="109.702"
+                                    viewBox="0 0 122.457 109.702">
+                                    <path fill="#f1f6f9"
+                                        d="M49.855527 9.984102c-4.337424-.815024-8.766002-1.633779-13.152776-1.113889-8.196034.975107-15.344329 6.696991-19.41555 13.879649s-5.363288 15.655094-5.187042 23.907191c.156996 7.385448 1.479849 14.875357 4.972905 21.38465s9.337384 11.961229 16.458344 13.922244c4.833752 1.331211 10.056683 1.044827 14.74081 2.829827 7.560693 2.881382 12.209757 10.489626 19.01235 14.870016a25.650039 25.650039 0 0024.16316 1.698928c8.342551-3.846451 14.03857-12.107291 16.641338-20.918947s2.471077-18.187687 1.756125-27.346305c-.843101-10.912846-3.01686-22.783019-11.354287-29.869462-6.037066-5.130853-14.208558-6.772976-21.995428-8.235353z"
+                                        data-name="Path 1354" />
+                                </svg>
+                            </div>
+                            <div class="icon">
+                                <img src=" /images/service/ui-ux.svg " alt="ui-ux">
+                            </div>
+                        </div>
+                        <div class="mt-5">
+                            <h4 id="uiux-design">UI/UX Design</h4>
+<p>Lorem ipsum dolor sit amet conset sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat.
+                        </div>
+                    </div>
+                    
+                    <div class="service__slider_item">
+                        <div class="service__slider_item-icon">
+                            <div class="icon-background">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="122.457" height="109.702"
+                                    viewBox="0 0 122.457 109.702">
+                                    <path fill="#f1f6f9"
+                                        d="M49.855527 9.984102c-4.337424-.815024-8.766002-1.633779-13.152776-1.113889-8.196034.975107-15.344329 6.696991-19.41555 13.879649s-5.363288 15.655094-5.187042 23.907191c.156996 7.385448 1.479849 14.875357 4.972905 21.38465s9.337384 11.961229 16.458344 13.922244c4.833752 1.331211 10.056683 1.044827 14.74081 2.829827 7.560693 2.881382 12.209757 10.489626 19.01235 14.870016a25.650039 25.650039 0 0024.16316 1.698928c8.342551-3.846451 14.03857-12.107291 16.641338-20.918947s2.471077-18.187687 1.756125-27.346305c-.843101-10.912846-3.01686-22.783019-11.354287-29.869462-6.037066-5.130853-14.208558-6.772976-21.995428-8.235353z"
+                                        data-name="Path 1354" />
+                                </svg>
+                            </div>
+                            <div class="icon">
+                                <img src=" /images/service/web.svg " alt="ui-ux">
+                            </div>
+                        </div>
+                        <div class="mt-5">
+                            <h4 id="web-development">Web Development</h4>
+<p>Lorem ipsum dolor sit amet conset sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat.
+                        </div>
+                    </div>
+                    
+                    <div class="service__slider_item">
+                        <div class="service__slider_item-icon">
+                            <div class="icon-background">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="122.457" height="109.702"
+                                    viewBox="0 0 122.457 109.702">
+                                    <path fill="#f1f6f9"
+                                        d="M49.855527 9.984102c-4.337424-.815024-8.766002-1.633779-13.152776-1.113889-8.196034.975107-15.344329 6.696991-19.41555 13.879649s-5.363288 15.655094-5.187042 23.907191c.156996 7.385448 1.479849 14.875357 4.972905 21.38465s9.337384 11.961229 16.458344 13.922244c4.833752 1.331211 10.056683 1.044827 14.74081 2.829827 7.560693 2.881382 12.209757 10.489626 19.01235 14.870016a25.650039 25.650039 0 0024.16316 1.698928c8.342551-3.846451 14.03857-12.107291 16.641338-20.918947s2.471077-18.187687 1.756125-27.346305c-.843101-10.912846-3.01686-22.783019-11.354287-29.869462-6.037066-5.130853-14.208558-6.772976-21.995428-8.235353z"
+                                        data-name="Path 1354" />
+                                </svg>
+                            </div>
+                            <div class="icon">
+                                <img src=" /images/service/creative.svg " alt="ui-ux">
+                            </div>
+                        </div>
+                        <div class="mt-5">
+                            <h4 id="creative-design">Creative Design</h4>
+<p>Lorem ipsum dolor sit amet conset sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat.
+                        </div>
+                    </div>
+                    
+                    <div class="service__slider_item">
+                        <div class="service__slider_item-icon">
+                            <div class="icon-background">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="122.457" height="109.702"
+                                    viewBox="0 0 122.457 109.702">
+                                    <path fill="#f1f6f9"
+                                        d="M49.855527 9.984102c-4.337424-.815024-8.766002-1.633779-13.152776-1.113889-8.196034.975107-15.344329 6.696991-19.41555 13.879649s-5.363288 15.655094-5.187042 23.907191c.156996 7.385448 1.479849 14.875357 4.972905 21.38465s9.337384 11.961229 16.458344 13.922244c4.833752 1.331211 10.056683 1.044827 14.74081 2.829827 7.560693 2.881382 12.209757 10.489626 19.01235 14.870016a25.650039 25.650039 0 0024.16316 1.698928c8.342551-3.846451 14.03857-12.107291 16.641338-20.918947s2.471077-18.187687 1.756125-27.346305c-.843101-10.912846-3.01686-22.783019-11.354287-29.869462-6.037066-5.130853-14.208558-6.772976-21.995428-8.235353z"
+                                        data-name="Path 1354" />
+                                </svg>
+                            </div>
+                            <div class="icon">
+                                <img src=" /images/service/branding.svg " alt="ui-ux">
+                            </div>
+                        </div>
+                        <div class="mt-5">
+                            <h4 id="branding">Branding</h4>
+<p>Lorem ipsum dolor sit amet conset sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat.
+                        </div>
+                    </div>
+                    
+                    <div class="service__slider_item">
+                        <div class="service__slider_item-icon">
+                            <div class="icon-background">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="122.457" height="109.702"
+                                    viewBox="0 0 122.457 109.702">
+                                    <path fill="#f1f6f9"
+                                        d="M49.855527 9.984102c-4.337424-.815024-8.766002-1.633779-13.152776-1.113889-8.196034.975107-15.344329 6.696991-19.41555 13.879649s-5.363288 15.655094-5.187042 23.907191c.156996 7.385448 1.479849 14.875357 4.972905 21.38465s9.337384 11.961229 16.458344 13.922244c4.833752 1.331211 10.056683 1.044827 14.74081 2.829827 7.560693 2.881382 12.209757 10.489626 19.01235 14.870016a25.650039 25.650039 0 0024.16316 1.698928c8.342551-3.846451 14.03857-12.107291 16.641338-20.918947s2.471077-18.187687 1.756125-27.346305c-.843101-10.912846-3.01686-22.783019-11.354287-29.869462-6.037066-5.130853-14.208558-6.772976-21.995428-8.235353z"
+                                        data-name="Path 1354" />
+                                </svg>
+                            </div>
+                            <div class="icon">
+                                <img src=" /images/service/ui-ux.svg " alt="ui-ux">
+                            </div>
+                        </div>
+                        <div class="mt-5">
+                            <h4 id="uiux-design">UI/UX Design</h4>
+<p>Lorem ipsum dolor sit amet conset sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat.
+                        </div>
+                    </div>
+                    
+                    <div class="service__slider_item">
+                        <div class="service__slider_item-icon">
+                            <div class="icon-background">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="122.457" height="109.702"
+                                    viewBox="0 0 122.457 109.702">
+                                    <path fill="#f1f6f9"
+                                        d="M49.855527 9.984102c-4.337424-.815024-8.766002-1.633779-13.152776-1.113889-8.196034.975107-15.344329 6.696991-19.41555 13.879649s-5.363288 15.655094-5.187042 23.907191c.156996 7.385448 1.479849 14.875357 4.972905 21.38465s9.337384 11.961229 16.458344 13.922244c4.833752 1.331211 10.056683 1.044827 14.74081 2.829827 7.560693 2.881382 12.209757 10.489626 19.01235 14.870016a25.650039 25.650039 0 0024.16316 1.698928c8.342551-3.846451 14.03857-12.107291 16.641338-20.918947s2.471077-18.187687 1.756125-27.346305c-.843101-10.912846-3.01686-22.783019-11.354287-29.869462-6.037066-5.130853-14.208558-6.772976-21.995428-8.235353z"
+                                        data-name="Path 1354" />
+                                </svg>
+                            </div>
+                            <div class="icon">
+                                <img src=" /images/service/web.svg " alt="ui-ux">
+                            </div>
+                        </div>
+                        <div class="mt-5">
+                            <h4 id="web-development">Web Development</h4>
+<p>Lorem ipsum dolor sit amet conset sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat.
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<section class="section portfolio" id="portfolio">
+  <div class="container">
+    <div class="row text-center">
+      <div class="col-lg-6 offset-lg-3">
+        <div class="portfolio__header mb-5">
+          <span class="top-title">My Portfolio</span>
+          <h2 id="check-some-of-my-recent-work">Check Some of My Recent Work</h2>
+
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-12">
+        <div class="portfolio-item-grid">
+          
+          <div class="portfolio-item">
+            <img src="images/portfolio/portfolio-1.png" class="portfolio-item-thumb" alt="portfolio-thumb" />
+            <div class="portfolio-item-content">
+              <span>Development, UX Design</span>
+              <h3 class="mb-0">
+                <a class="text-dark" href="/portfolio/case-study-one/">Case Study One</a>
+              </h3>
+              <a class="see-more-btn" href="/portfolio/case-study-one/">See details</a>
+            </div>
           </div>
           
+          <div class="portfolio-item">
+            <img src="images/portfolio/portfolio-2.png" class="portfolio-item-thumb" alt="portfolio-thumb" />
+            <div class="portfolio-item-content">
+              <span>Web Design, Branding</span>
+              <h3 class="mb-0">
+                <a class="text-dark" href="/portfolio/event-app-case-study/">Event App Case Study</a>
+              </h3>
+              <a class="see-more-btn" href="/portfolio/event-app-case-study/">See details</a>
+            </div>
+          </div>
           
-            
+          <div class="portfolio-item">
+            <img src="images/portfolio/portfolio-4.png" class="portfolio-item-thumb" alt="portfolio-thumb" />
+            <div class="portfolio-item-content">
+              <span>UX Design</span>
+              <h3 class="mb-0">
+                <a class="text-dark" href="/portfolio/ux-case-study-for-agriculture-app/">UX Case Study for Agriculture App</a>
+              </h3>
+              <a class="see-more-btn" href="/portfolio/ux-case-study-for-agriculture-app/">See details</a>
+            </div>
+          </div>
           
-        
-      
-    
-
-    
-
-  
-
-
-
-
-  
-
-
-
-
-  
-  
-    
-  
-
-
-<footer class="container-fluid text-center align-content-center footer pb-2">
-  <div class="container pt-5">
-    <div class="row text-left">
-      <div class="col-md-4 col-sm-12">
-        <h5>Navigation</h5>
-        
-        <ul>
-            
-              
-              
-                
-              
-              <li class="nav-item">
-                <a class="smooth-scroll" href="#about">About</a>
-              </li>
-            
-            
-              
-              
-                
-              
-              <li class="nav-item">
-                <a class="smooth-scroll" href="#skills">Skills</a>
-              </li>
-            
-            
-              
-              
-                
-              
-              <li class="nav-item">
-                <a class="smooth-scroll" href="#experiences">Experiences</a>
-              </li>
-            
-            
-              
-              
-                
-              
-              <li class="nav-item">
-                <a class="smooth-scroll" href="#projects">Projects</a>
-              </li>
-            
-            
-              
-              
-                
-              
-              <li class="nav-item">
-                <a class="smooth-scroll" href="#recent-posts">Recent Posts</a>
-              </li>
-            
-            
-              
-              
-                
-              
-              <li class="nav-item">
-                <a class="smooth-scroll" href="#achievements">Achievements</a>
-              </li>
-            
-        </ul>
-        
-
-      </div>
-      
-      <div class="col-md-4 col-sm-12">
-        <h5>Contact me:</h5>
-        <ul>
+          <div class="portfolio-item">
+            <img src="images/portfolio/portfolio-3.png" class="portfolio-item-thumb" alt="portfolio-thumb" />
+            <div class="portfolio-item-content">
+              <span>UX Design, UX Research</span>
+              <h3 class="mb-0">
+                <a class="text-dark" href="/portfolio/recipe-app-ux-study/">Recipe App Ux Study</a>
+              </h3>
+              <a class="see-more-btn" href="/portfolio/recipe-app-ux-study/">See details</a>
+            </div>
+          </div>
           
-          <li><span>Email: </span> <span>johndoe@example.com</span></li>
-          
-          <li><span>Phone: </span> <span>&#43;0123456789</span></li>
-          
-        </ul>
-      </div>
-      
-      
-    </div>
-  </div>
-  <hr />
-  <div class="container">
-    <div class="row text-left">
-      <div class="col-md-4">
-        <a id="theme" href="https://github.com/hossainemruz/toha" target="#">
-          <img src="/assets/images/inverted-logo.png">
-          Toha
-        </a>
-      </div>
-      <div class="col-md-4 text-center">© 2020 Copyright.</div>
-      <div class="col-md-4 text-right">
-        <a id="hugo" href="https://gohugo.io/">Powered by
-        <img
-          src="/assets/images/hugo-logo-wide.svg"
-          alt="Hugo Logo"
-          height="18"
-        />
-        </a>
+        </div>
       </div>
     </div>
   </div>
-</footer>
-
-    <script src="/assets/js/jquery-3.4.1.min.js"></script>
-<script src="/assets/js/popper.min.js"></script>
-<script src="/assets/js/bootstrap.min.js"></script>
-
-<script src="/assets/js/navbar.js"></script>
-<script src="/assets/js/main.js"></script>
+</section>
 
 
-    
-    <script src="/assets/js/itype.min.js"></script>
-    <script src="/assets/js/github-button.js"></script>
-    <script src="/assets/js/home.js"></script>
-    <script src="/assets/js/jquery.filterizr.min.js"></script>
-  </body>
+
+
+
+<section class="section resume" id="resume">
+    <div class="resume__background"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="resume__heading">
+                    <div class="text-light">
+                        <span class="top-title pre-line">My Resume</span>
+                        <h2 id="my-expertises">My Expertises</h2>
+<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore</p>
+<p>Magna aliquyam erat, sed diam voluptua. At vero eos accusam justo.</p>
+
+                    </div>
+
+                    <div class="btn-group nav mt-5">
+                        <a href="#education" class="btn btn-primary active" data-toggle="tab">Education</a>
+                        <a href="#experience" class="btn btn-primary" data-toggle="tab">Experiences</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="tab-content ">
+                    <div class="resume__education tab-pane active" id="education">
+                        
+                        
+                        <div class="resume__education_item">
+                            <span class="pre-line text-primary"> 2008-2010 </span>
+                            <h4 id="master-in-arts">Master in Arts</h4>
+<p>Lorem ipsum dolor sit amet conset sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
+                        </div>
+                        
+                        <div class="resume__education_item">
+                            <span class="pre-line text-primary"> 2008-2010 </span>
+                            <h4 id="master-in-arts">Master in Arts</h4>
+<p>Lorem ipsum dolor sit amet conset sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
+                        </div>
+                        
+                        <div class="resume__education_item">
+                            <span class="pre-line text-primary"> 2008-2010 </span>
+                            <h4 id="master-in-arts">Master in Arts</h4>
+<p>Lorem ipsum dolor sit amet conset sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
+                        </div>
+                        
+                        <div class="resume__education_item">
+                            <span class="pre-line text-primary"> 2008-2010 </span>
+                            <h4 id="master-in-arts">Master in Arts</h4>
+<p>Lorem ipsum dolor sit amet conset sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
+                        </div>
+                        
+
+                    </div>
+
+                    <div class="resume__education tab-pane" id="experience">
+                        
+                        
+                        <div class="resume__education_item">
+                            <span class="pre-line text-primary"> 2016-Present </span>
+                            <h4 id="umbrella-co">Umbrella co.</h4>
+<p>Lorem ipsum dolor sit amet conset sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
+                        </div>
+                        
+                        <div class="resume__education_item">
+                            <span class="pre-line text-primary"> 2010-2016 </span>
+                            <h4 id="aperture-science">Aperture Science</h4>
+<p>Lorem ipsum dolor sit amet conset sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
+                        </div>
+                        
+                        <div class="resume__education_item">
+                            <span class="pre-line text-primary"> 2005-2010 </span>
+                            <h4 id="acme-inc">ACME Inc.</h4>
+<p>Lorem ipsum dolor sit amet conset sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
+                        </div>
+                        
+                        <div class="resume__education_item">
+                            <span class="pre-line text-primary"> 2001-2005 </span>
+                            <h4 id="lexcorp">LexCorp</h4>
+<p>Lorem ipsum dolor sit amet conset sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
+                        </div>
+                        
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<section class="section skill">
+    <div class="skill__background_shape">
+        <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 600">
+            <defs>
+                <linearGradient id="d" x1="0.929" y1="0.111" x2="0.263" y2="0.935" gradientUnits="objectBoundingBox">
+                    <stop offset="0" stop-color="#f1f6f9" />
+                    <stop offset="1" stop-color="#f1f6f9" stop-opacity="0" />
+                </linearGradient>
+            </defs>
+            <g data-name="blob-shape (3)">
+                <path class="blob" fill="url(#d)"
+                    d="M455.4 151.1c43.1 36.7 73.4 92.8 60.8 136.3-12.7 43.5-68.1 74.4-111.3 119.4-43.1 45-74 104.1-109.8 109-35.9 5-76.7-44.2-111.8-89.2-35.2-45-64.7-85.8-70.8-132.6-6-46.8 11.6-99.6 46.7-136.3 35.2-36.6 88-57.2 142.4-58.8 54.5-1.7 110.6 15.6 153.8 52.2z" />
+            </g>
+        </svg>
+    </div>
+    <div class="skill__background_pattern">
+        <img src="images/service/background-pattern.svg" alt="background-shape">
+    </div>
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <div class="skill__thumb">
+                    <div class="skill__thumb_pattern">
+                        <img src="images/hero/figure-svg.svg" alt="figure-svg">
+                    </div>
+                    <div class="skill__thumb_image">
+                        <img src="/images/skill/skill_image.jpg" alt="skill-img" style='
+                                        -webkit-mask: url(/images/skill/skill-mask-svg.svg);
+                                        -webkit-mask-repeat: no-repeat;
+                                        -webkit-mask-size: contain;
+                                        -webkit-mask-position: center center;
+                                    '>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="skill__progress">
+                    <div class="skill__progress_heading mb-5">
+                        <span class="top-title pre-line">My Skills</span>
+                        <h2 id="why-hire-me-for-your-next-project">Why hire me for your next project?</h2>
+<p>My goal is to build a strong supportive professional network among all freelancers and startups in order to improve their performance.
+                    </div>
+                    
+                    
+                    <div class="skill__progress_item">
+                        <span class="d-inline-block text-dark"> HTML </span>
+                        <div class="progress-value float-right"><span>69</span>%</div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:69%;" aria-valuemin="0"
+                                aria-valuemax="69"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill__progress_item">
+                        <span class="d-inline-block text-dark"> CSS </span>
+                        <div class="progress-value float-right"><span>60</span>%</div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:60%;" aria-valuemin="0"
+                                aria-valuemax="60"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill__progress_item">
+                        <span class="d-inline-block text-dark"> Javascript </span>
+                        <div class="progress-value float-right"><span>85</span>%</div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:85%;" aria-valuemin="0"
+                                aria-valuemax="85"></div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<section class="section testimonial">
+    <div class="testimonial__background_shape">
+        <svg viewBox="0 0 1920 79">
+            <path d="M0 0h1920v79L0 0z" data-name="Path 1450" />
+        </svg>
+    </div>
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-lg-6 offset-lg-3">
+                <div class="testimonial__header">
+                    <span class="top-title">Testimonials</span>
+                    <h2 id="what-people-are-say-about-me">What People are Say About Me?</h2>
+
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="testimonial__slider">
+                    
+                    
+                    <div class="testimonial__slider_item">
+                        
+                        <ul class="testimonial__slider_item-rating">
+                            
+                            
+                            
+                            
+                            <li><i class="fa fa-star"></i></li>
+                            
+                            
+                            
+                            <li><i class="fa fa-star"></i></li>
+                            
+                            
+                            
+                            <li><i class="fa fa-star"></i></li>
+                            
+                            
+                            
+                            <li><i class="fa fa-star"></i></li>
+                            
+                            
+                            
+                            <li><i class="fa fa-star"></i></li>
+                            
+                            
+                        </ul>
+                        
+                        <p class="testimonial__slider_item-content"> Takimata sanctus est lorem ipsum dolor sit amet lorem ipsum dolor sit amet consetur sad ipscing elitr sed diam nonumy eirmod tempor invidunt labore dolore magna. </p>
+                        <p class="testimonial__slider_item-author"><span>Ryan Cook</span> | Jan 20, 2020</p>
+                    </div>
+                    
+                    <div class="testimonial__slider_item">
+                        
+                        <ul class="testimonial__slider_item-rating">
+                            
+                            
+                            
+                            
+                            <li><i class="fa fa-star"></i></li>
+                            
+                            
+                            
+                            <li><i class="fa fa-star"></i></li>
+                            
+                            
+                            
+                            <li><i class="fa fa-star"></i></li>
+                            
+                            
+                            
+                            <li><i class="fa fa-star"></i></li>
+                            
+                            
+                            
+                            <li><i class="fa fa-star inactive"></i></li>
+                            
+                            
+                        </ul>
+                        
+                        <p class="testimonial__slider_item-content"> Takimata sanctus est lorem ipsum dolor sit amet lorem ipsum dolor sit amet consetur sad ipscing elitr sed diam nonumy eirmod tempor invidunt labore dolore magna. </p>
+                        <p class="testimonial__slider_item-author"><span>Justin Trudo</span> | Jan 16, 2020</p>
+                    </div>
+                    
+                    <div class="testimonial__slider_item">
+                        
+                        <ul class="testimonial__slider_item-rating">
+                            
+                            
+                            
+                            
+                            <li><i class="fa fa-star"></i></li>
+                            
+                            
+                            
+                            <li><i class="fa fa-star"></i></li>
+                            
+                            
+                            
+                            <li><i class="fa fa-star"></i></li>
+                            
+                            
+                            
+                            <li><i class="fa fa-star inactive"></i></li>
+                            
+                            
+                            
+                            <li><i class="fa fa-star inactive"></i></li>
+                            
+                            
+                        </ul>
+                        
+                        <p class="testimonial__slider_item-content"> Takimata sanctus est lorem ipsum dolor sit amet lorem ipsum dolor sit amet consetur sad ipscing elitr sed diam nonumy eirmod tempor invidunt labore dolore magna. </p>
+                        <p class="testimonial__slider_item-author"><span>Franky Filth</span> | Mar 08, 2020</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<section class="section blog-preview" id="blog">
+	<div class="blog-preview__shape">
+		<img src="images/blog/blog-shape.svg" alt="blog shape" />
+	</div>
+	<div class="container">
+		<div class="row mb-5">
+			<div class="col-lg-6">
+				<div class="blog-preview__header">
+					<span class="top-title pre-line">Blog</span>
+					<h2 id="recent-article">Recent Article</h2>
+<p>Enjoy team diversity and increase their networks among others people in various fields by provided.
+				</div>
+			</div>
+			<div class="col-lg-6">
+				<div class="blog-preview__header_button desktop">
+					<a class="btn btn-outline-secondary  btn-zoom m-3" href="/blog">See all post</a>
+				</div>
+			</div>
+		</div>
+
+		<div class="row">
+			
+			<div class="col-lg-4">
+				<div class="blog-preview__item">
+					<div class="blog-preview__item-thumb">
+						<img src="/images/allpost/allPost-6.jpg" alt="post-image">
+					</div>
+					<div class="blog-preview__item-content bg-white">
+						<span class="small">September 13, 2020</span>
+						<h5 class="mb-0">
+							<a class="text-dark" href="/blog/markdown-formatting-demo/">Markdown Formatting Demo</a>
+						</h5>
+					</div>
+				</div>
+			</div>
+			
+			<div class="col-lg-4">
+				<div class="blog-preview__item">
+					<div class="blog-preview__item-thumb">
+						<img src="/images/allpost/allPost-2.jpg" alt="post-image">
+					</div>
+					<div class="blog-preview__item-content bg-white">
+						<span class="small">July 13, 2020</span>
+						<h5 class="mb-0">
+							<a class="text-dark" href="/blog/designer-conference-at-florida-2020/">Designer Conference at Florida 2020</a>
+						</h5>
+					</div>
+				</div>
+			</div>
+			
+			<div class="col-lg-4">
+				<div class="blog-preview__item">
+					<div class="blog-preview__item-thumb">
+						<img src="/images/allpost/allPost-7.jpg" alt="post-image">
+					</div>
+					<div class="blog-preview__item-content bg-white">
+						<span class="small">July 13, 2020</span>
+						<h5 class="mb-0">
+							<a class="text-dark" href="/blog/benjamin-franklins-thoughts-about-new-designers/">Benjamin Franklins thoughts about new designers</a>
+						</h5>
+					</div>
+				</div>
+			</div>
+			
+
+		</div>
+		<div class="row">
+			<div class="col-lg-12">
+				<div class="blog-preview__header_button mobile">
+					<a class="btn btn-outline-secondary btn-zoom" href="/blog">See all post</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+ 
+
+
+  </div>
+  <section class="footer" id="contact">
+	<div class="footer__background_shape">
+		<svg viewBox="0 0 1920 79">
+			<path d="M0 0h1920v79L0 0z" data-name="Path 1450" />
+		</svg>
+	</div>
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-12">
+				<div class="footer__cta">
+					<div class="shape-1">
+						<svg xmlns="http://www.w3.org/2000/svg" width="357" height="315.029" viewBox="0 0 357 315.029">
+							<path data-name="Path 1449"
+								d="M76.1-157.222C91.746-135.8 87.2-94.273 99.993-61.945c12.7 32.328 42.661 55.459 39.248 73.282-3.318 17.823-40.007 30.337-65.6 43.325-25.5 12.988-39.912 26.545-60.01 42.566-20.1 16.116-46.074 34.6-63.328 27.682-17.349-6.921-25.976-39.153-59.915-59.82s-93.1-29.768-105.325-51.478 22.373-56.028 43.609-93.949c21.331-37.921 29.2-79.35 53.563-96.793 24.459-17.444 65.414-10.9 103.9-6.921 38.396 3.982 74.326 5.404 89.965 26.829z"
+								transform="translate(217.489 188.626)" />
+						</svg>
+					</div>
+					<div class="shape-2">
+						<svg xmlns="http://www.w3.org/2000/svg" width="357" height="315.029" viewBox="0 0 357 315.029">
+							<path data-name="Path 1449"
+								d="M76.1-157.222C91.746-135.8 87.2-94.273 99.993-61.945c12.7 32.328 42.661 55.459 39.248 73.282-3.318 17.823-40.007 30.337-65.6 43.325-25.5 12.988-39.912 26.545-60.01 42.566-20.1 16.116-46.074 34.6-63.328 27.682-17.349-6.921-25.976-39.153-59.915-59.82s-93.1-29.768-105.325-51.478 22.373-56.028 43.609-93.949c21.331-37.921 29.2-79.35 53.563-96.793 24.459-17.444 65.414-10.9 103.9-6.921 38.396 3.982 74.326 5.404 89.965 26.829z"
+								transform="translate(217.489 188.626)" />
+						</svg>
+					</div>
+					<div class="text-light footer__cta_content">
+						<span>Contact me</span>
+						<h2 class="mb-0">Let’s Start a Project</h2>
+					</div>
+					<div class="footer__cta_action">
+						<a class="btn btn-light btn-zoom" href="/contact">Get in
+							touch</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="row footer__widget">
+			<div class="col-lg-4">
+				<div class="footer__widget_logo mb-5">
+					<img src="/images/contact/widget-logo.png" alt="widget-logo">
+				</div>
+			</div>
+			<div class="col-lg-4">
+				<div class="text-light footer__widget_sitemap mb-5">
+					<h4 class="base-font">Sitemap</h4>
+					<ul class="unstyle-list small">
+						
+						
+						<li class="mb-2"><a class="text-light" href="/about">About me</a></li>
+						
+						<li class="mb-2"><a class="text-light" href="/">Frequently Ask Question</a></li>
+						
+						<li class="mb-2"><a class="text-light" href="/">Privacy &amp; Policy</a></li>
+						
+						<li class="mb-2"><a class="text-light" href="/">Latest Article</a></li>
+						
+					</ul>
+				</div>
+			</div>
+			<div class="col-lg-4">
+				<div class="text-light footer__widget_address mb-5">
+					<h4 class="base-font">Address</h4>
+					
+					<ul class="fa-ul small">
+						<li class="mb-2"><a class="text-light" href="tel:&#43;%28448%29%20833%205272%20332"><span class="fa-li"><i
+										class="fa fa-phone"></i></span>&#43;(448) 833 5272 332</a></li>
+						<li class="mb-2"><a class="text-light" href="mailto:hello@example.com"><span class="fa-li"><i
+										class="fa fa-envelope"></i></span>hello@example.com</a></li>
+						<li class="mb-2">
+							<span class="fa-li"><i class="fa fa-map-marker"></i></span>23 Khan Niketon, Grand Street, NYK.</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="row footer__footer">
+			<div class="col-lg-6">
+				<div class="footer__footer_copy text-light">
+					<p>All right reserved copyright © Portio 2020</p>
+				</div>
+			</div>
+			<div class="col-lg-6">
+				<div class="footer__footer_social">
+					<ul class="unstyle-list">
+						
+						
+						<li class="d-inline-block mx-2"><a class="text-light" target="_blank" href="https://www.facebook.com/"><i
+									class="fa fa-facebook-official"></i></a>
+						</li>
+						
+						<li class="d-inline-block mx-2"><a class="text-light" target="_blank" href="https://www.linkedin.com/"><i
+									class="fa fa-linkedin-square"></i></a>
+						</li>
+						
+						<li class="d-inline-block mx-2"><a class="text-light" target="_blank" href="https://www.pinterest.com/"><i
+									class="fa fa-pinterest-square"></i></a>
+						</li>
+						
+						<li class="d-inline-block mx-2"><a class="text-light" target="_blank" href="https://twitter.com/"><i
+									class="fa fa-twitter-square"></i></a>
+						</li>
+						
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<script src="https://maps.googleapis.com/maps/api/js?key=YOUR%20GOOGLE%20MAP%20API&libraries=geometry"></script>
+<script src="/plugins/jQuery/jquery.min.js"></script>
+<script src="/plugins/bootstrap/bootstrap.min.js"></script>
+<script src="/plugins/slick/slick.min.js"></script>
+<script src="/plugins/slick/slick.min.js"></script>
+<script src="/plugins/waypoint/jquery.waypoints.min.js"></script>
+<script src="/plugins/magnafic-popup/jquery.magnific-popup.min.js"></script>
+<script src="/plugins/tweenmax/TweenMax.min.js"></script>
+<script src="/plugins/imagesloaded/imagesloaded.min.js"></script>
+<script src="/plugins/masonry/masonry.min.js"></script>
+
+<script src="/js/form-handler.min.js"></script>
+
+<script src="/js/script.min.js"></script>
+</body>
+
 </html>
