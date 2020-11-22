@@ -1,4 +1,4 @@
-baseurl = "https://devanmcgranahan.science/"
+baseurl = "/"
 title = "Devan Allen McGranahan"
 theme = "hugo-creative-portfolio-theme"
 languageCode = "en-us"
