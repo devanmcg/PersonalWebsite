@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Research on Devan Allen McGranahan</title>
+    <link>/categories/research/</link>
+    <description>Recent content in Research on Devan Allen McGranahan</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 22 Nov 2020 10:07:47 +0600</lastBuildDate>
+    
+	<atom:link href="/categories/research/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Fire Science DIY</title>
+      <link>/blog/post-2/</link>
+      <pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
+      
+      <guid>/blog/post-2/</guid>
+      <description>FireScienceDIY contains resources for open-source solutions in wildland fire science. Materials include:</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -12,6 +12,15 @@
     
     
     <item>
+      <title>Arduino</title>
+      <link>/tags/arduino/</link>
+      <pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
+      
+      <guid>/tags/arduino/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Book</title>
       <link>/tags/book/</link>
       <pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
@@ -26,6 +35,24 @@
       <pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
       
       <guid>/tags/fire-ecology/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Projects</title>
+      <link>/tags/projects/</link>
+      <pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
+      
+      <guid>/tags/projects/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>R</title>
+      <link>/tags/r/</link>
+      <pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
+      
+      <guid>/tags/r/</guid>
       <description></description>
     </item>
     

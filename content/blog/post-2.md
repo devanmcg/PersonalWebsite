@@ -1,25 +1,31 @@
 ---
 title: "Fire Science DIY"
-date: 2019-10-29T10:07:47+06:00
+date: 2020-11-22T10:07:47+06:00
 draft: false
 
 # post thumb
-image: "images/featured-post/post-2.jpg"
+image: "images/post/FireScienceDIY.png"
 
 # meta description
 description: "this is meta description"
 
 # taxonomies
 categories: 
-  - "HTML & CSS"
+  - "Research"
 tags:
-  - "Photos"
-  - "Game"
-  - "React"
-  - "Python"
-  - "New"
+  - "Projects"
+  - "Arduino"
+  - "Wildland fire science"
+  - "R"
 
 # post type
-type: "featured"
+type: "post"
 ---
 
+[FireScienceDIY](http://diyfirescience.info) contains resources for open-source solutions in wildland fire science.
+Materials include:
+
+* Descriptions of DIY thermocouple dataloggers based on Arduino microcontrollers 
+* Processing sketches for the Arduino IDE
+* R script for processing and analysing time-temperature data
+* Links to papers and other research products related to open-source fire ecology
