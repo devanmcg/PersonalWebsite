@@ -13,8 +13,6 @@ description: "this is meta description"
 type : "about"
 ---
 
-# General biography 
-
 I am an ecologist with a keen interest in understanding how human land-use can be made more analagous to natural ecosystems. 
 I am most interested in how fire and grazing can be managed in rangelands around the world to enhance ecoystem service delivery and conserve biodiversity while ensuring sustainable rural livelihoods.
 
