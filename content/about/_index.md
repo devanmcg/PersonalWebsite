@@ -46,14 +46,21 @@ I'm excited to continue studying wildland fire science and the ecology of rangel
 ## Prior positions
 
 Associate Professor of Range Science, School of Natural Resource Sciences, North Dakota State University
+
 Assistant Professor of Range Science, School of Natural Resource Sciences, North Dakota State University
+
 Faculty Fulbright Scholar, Grassland Science, University of KwaZulu-Natal, South Africa
+
 Post-doctoral fellow, Environmental Studies, The University of the South, Sewanee, TN
+
 Graduate Research Assistant, Natural Resource Ecology & Management, Iowa State University
+
 Visting Scholar, Environmental Studies, Brown University
 
 ## Education 
 
 PhD Ecology & Evolutionary Biology, 2011: Iowa State University, Ames, Iowa
+
 MSc Sustainable Agriculture, 2008: Iowa State University, Ames, Iowa
+
 BA Biology, 2004: Grinnell College, Grinnell, Iowa 
