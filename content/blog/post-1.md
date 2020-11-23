@@ -28,6 +28,4 @@ The fire ecology canon has another entry.
 A new textbook by Carissa Wonkka and myself is [now available for purchase](https://www.routledge.com/Ecology-of-Fire-Dependent-Ecosystems-Wildland-Fire-Science-Policy-and/McGranahan-Wonkka/p/book/9781138597150). 
 Several nice folks have said a lot of nice things about it, so you should check it out!
 
-<hr>
 
-![image](../../images/featured-post/BookCover.png)
