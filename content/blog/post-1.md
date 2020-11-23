@@ -1,5 +1,5 @@
 ---
-title: "Book | Ecology of Fire-Dependent Ecosystems"
+title: "Ecology of Fire-Dependent Ecosystems"
 date: 2020-11-22T10:07:47+06:00
 draft: false
 
