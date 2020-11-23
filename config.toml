@@ -5,8 +5,9 @@ title = "Devan Allen McGranahan"
 theme = "liva-hugo"
 summaryLength = "10"
 paginate = 6
-disqusShortname = ""
+disqusShortname = "personalwebsite-5"
 ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_cache$", "\\.knit\\.md$", "\\.utf8\\.md$"]
+favicon = "icon.ico"
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
@@ -81,7 +82,7 @@ ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_cache$", "\\.knit\\.md$", "\\.utf8\
 [params]
 logo = "images/logo.png"
 home = "Home"
-favicon = "icon.ico"
+
 # Meta data
 description = "Personal webpage for Devan Allen McGranahan"
 author = "Devan McGranahan"
