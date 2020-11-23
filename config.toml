@@ -82,6 +82,7 @@ favicon = "icon.ico"
 [params]
 logo = "images/logo.png"
 home = "Home"
+favicon = "images/icon.ico"
 
 # Meta data
 description = "Personal webpage for Devan Allen McGranahan"
