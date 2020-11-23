@@ -83,7 +83,7 @@ home = "Home"
 favicon = "icon.ico"
 # Meta data
 description = "Personal webpage for Devan Allen McGranahan"
-author = " "
+author = "Devan McGranahan"
 # Google Analitycs
 googleAnalitycsID = "Your ID"
 # Contact Information
@@ -102,7 +102,7 @@ ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_cache$", "\\.knit\\.md$", "\\.utf8\
 
 # cookies
 [params.cookies]
-enable = true
+enable = false
 expire_days = 2
 
 
