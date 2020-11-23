@@ -80,6 +80,7 @@ disqusShortname = ""
 [params]
 logo = "images/logo.png"
 home = "Home"
+favicon = "icon.ico"
 # Meta data
 description = "Personal webpage for Devan Allen McGranahan"
 author = "Devan McGranahan"
@@ -89,6 +90,7 @@ googleAnalitycsID = "Your ID"
 email = "devan.mcgranahan@gmail.com"
 location = "Montana"
 
+ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_cache$", "\\.knit\\.md$", "\\.utf8\\.md$"]
 # Preloader
   [params.preloader]
   enable = true
@@ -98,12 +100,12 @@ location = "Montana"
   [params.search]
   enable = true
 
-############################ news letter ########################
-
 # cookies
 [params.cookies]
 enable = true
 expire_days = 2
+
+
 
 
 ############################# social site ########################
