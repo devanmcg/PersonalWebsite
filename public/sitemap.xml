@@ -3,17 +3,52 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
+    <loc>/tags/book/</loc>
+    <lastmod>2020-11-22T10:07:47+06:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/blog/post-1/</loc>
+    <lastmod>2020-11-22T10:07:47+06:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/categories/</loc>
+    <lastmod>2020-11-22T10:07:47+06:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/</loc>
+    <lastmod>2020-11-22T10:07:47+06:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/fire-ecology/</loc>
+    <lastmod>2020-11-22T10:07:47+06:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/categories/scholarship/</loc>
+    <lastmod>2020-11-22T10:07:47+06:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/</loc>
+    <lastmod>2020-11-22T10:07:47+06:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/wildland-fire-science/</loc>
+    <lastmod>2020-11-22T10:07:47+06:00</lastmod>
+  </url>
+  
+  <url>
     <loc>/about/</loc>
     <lastmod>2019-10-29T13:49:23+06:00</lastmod>
   </url>
   
   <url>
     <loc>/blog/</loc>
-    <lastmod>2019-10-29T13:49:23+06:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/</loc>
     <lastmod>2019-10-29T13:49:23+06:00</lastmod>
   </url>
   
@@ -28,27 +63,12 @@
   </url>
   
   <url>
-    <loc>/categories/android-and-gaming/</loc>
-    <lastmod>2019-10-29T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/categories/</loc>
-    <lastmod>2019-10-29T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
     <loc>/tags/game/</loc>
     <lastmod>2019-10-29T10:07:47+06:00</lastmod>
   </url>
   
   <url>
     <loc>/categories/go-language/</loc>
-    <lastmod>2019-10-29T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/blog/post-1/</loc>
     <lastmod>2019-10-29T10:07:47+06:00</lastmod>
   </url>
   
@@ -154,11 +174,6 @@
   
   <url>
     <loc>/tags/react/</loc>
-    <lastmod>2019-10-29T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/tags/</loc>
     <lastmod>2019-10-29T10:07:47+06:00</lastmod>
   </url>
   

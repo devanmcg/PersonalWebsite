@@ -6,10 +6,37 @@
     <description>Recent content in Tags on Devan Allen McGranahan</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Oct 2019 10:07:47 +0600</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2020 10:07:47 +0600</lastBuildDate>
     
 	<atom:link href="/tags/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Book</title>
+      <link>/tags/book/</link>
+      <pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
+      
+      <guid>/tags/book/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Fire ecology</title>
+      <link>/tags/fire-ecology/</link>
+      <pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
+      
+      <guid>/tags/fire-ecology/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Wildland fire science</title>
+      <link>/tags/wildland-fire-science/</link>
+      <pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
+      
+      <guid>/tags/wildland-fire-science/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Game</title>

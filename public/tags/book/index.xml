@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Book on Devan Allen McGranahan</title>
+    <link>/tags/book/</link>
+    <description>Recent content in Book on Devan Allen McGranahan</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 22 Nov 2020 10:07:47 +0600</lastBuildDate>
+    
+	<atom:link href="/tags/book/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Book | Ecology of Fire-Dependent Ecosystems</title>
+      <link>/blog/post-1/</link>
+      <pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
+      
+      <guid>/blog/post-1/</guid>
+      <description>Ecology of Fire-Dependent Ecosystems Wildland Fire Science, Policy, and Management The fire ecology canon has another entry.</description>
+    </item>
+    
+  </channel>
+</rss>
