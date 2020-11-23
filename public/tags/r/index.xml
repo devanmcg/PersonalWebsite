@@ -20,5 +20,14 @@
       <description>FireScienceDIY contains resources for open-source solutions in wildland fire science. Materials include:</description>
     </item>
     
+    <item>
+      <title>IntroRangeR</title>
+      <link>/blog/post-3/</link>
+      <pubDate>Tue, 29 Oct 2019 10:07:47 +0600</pubDate>
+      
+      <guid>/blog/post-3/</guid>
+      <description>IntroRangeR is a fully-online introductory course in the R statistical environment.</description>
+    </item>
+    
   </channel>
 </rss>

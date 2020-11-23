@@ -13,9 +13,9 @@ description: "Fire-Dependent Ecosystems"
 categories:
   - "Scholarship"
 tags:
-  - "Fire ecology"
-  - "Wildland fire science"
-  - "Book"
+  - "fire ecology"
+  - "wildland fire science"
+  - "book"
 
 # post type
 type: "featured"

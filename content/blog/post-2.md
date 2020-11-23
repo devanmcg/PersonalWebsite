@@ -13,10 +13,11 @@ description: "this is meta description"
 categories: 
   - "Research"
 tags:
-  - "Projects"
-  - "Arduino"
-  - "Wildland fire science"
+  - "projects"
+  - "arduino"
+  - "wildland fire science"
   - "R"
+  - "open-source"
 
 # post type
 type: "post"

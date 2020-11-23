@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>open-source on Devan Allen McGranahan</title>
+    <link>/tags/open-source/</link>
+    <description>Recent content in open-source on Devan Allen McGranahan</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 22 Nov 2020 10:07:47 +0600</lastBuildDate>
+    
+	<atom:link href="/tags/open-source/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Fire Science DIY</title>
+      <link>/blog/post-2/</link>
+      <pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
+      
+      <guid>/blog/post-2/</guid>
+      <description>FireScienceDIY contains resources for open-source solutions in wildland fire science. Materials include:</description>
+    </item>
+    
+    <item>
+      <title>IntroRangeR</title>
+      <link>/blog/post-3/</link>
+      <pubDate>Tue, 29 Oct 2019 10:07:47 +0600</pubDate>
+      
+      <guid>/blog/post-3/</guid>
+      <description>IntroRangeR is a fully-online introductory course in the R statistical environment.</description>
+    </item>
+    
+  </channel>
+</rss>
