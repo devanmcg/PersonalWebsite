@@ -6,6 +6,7 @@ theme = "liva-hugo"
 summaryLength = "10"
 paginate = 6
 disqusShortname = ""
+ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_cache$", "\\.knit\\.md$", "\\.utf8\\.md$"]
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
@@ -90,7 +91,6 @@ googleAnalitycsID = "Your ID"
 email = "devan.mcgranahan@gmail.com"
 location = "Montana"
 
-ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_cache$", "\\.knit\\.md$", "\\.utf8\\.md$"]
 # Preloader
   [params.preloader]
   enable = true
