@@ -30,12 +30,4 @@ Several nice folks have said a lot of nice things about it, so you should check 
 
 <hr>
 
-![image](images/featured-post/BookCover.png)
-
-
-
-<hr>
-
-##### Youtube video
-
-{{< youtube C0DPdy98e4c >}}
+![image](../../images/featured-post/BookCover.png)
