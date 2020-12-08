@@ -30,7 +30,4 @@ The talk targets outcomes of patch-burning we've seen in North Dakota that direc
 This is the focus of "PBG 2.0" in which conservation grazing "does not negatively affect" livestock performance, but in fact the intentional use of fire in grazing systems directly supports livestock performance.
 The presentation includes recent analyses on data as fresh as fall 2020. 
 
-
-
-<embed src="https://github.com/devanmcg/PersonalWebsite/raw/main/public/images/NebraskaRxFireConference2020.pdf" width="800px">
-
+<embed src="images/NebraskaRxFireConference2020.pdf" type="application/pdf" width="100%" height="600px" />
