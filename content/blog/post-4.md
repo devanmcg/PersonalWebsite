@@ -24,7 +24,7 @@ type: "post"
 
 
 I gave a presentation to the 2020 Nebraska Prescribed Fire Council meeting. 
-[A \texttt{.pdf} of this talk is available on GitHub](https://github.com/devanmcg/PersonalWebsite/raw/main/public/images/NebraskaRxFireConference2020.pdf).
+[A <tt>.pdf</tt> of this talk is available on GitHub](https://github.com/devanmcg/PersonalWebsite/raw/main/public/images/NebraskaRxFireConference2020.pdf).
 
 The talk targets outcomes of patch-burning we've seen in North Dakota that directly benefit livestock production. 
 This is the focus of "PBG 2.0" in which conservation grazing "does not negatively affect" livestock performance, but in fact the intentional use of fire in grazing systems directly supports livestock performance.
