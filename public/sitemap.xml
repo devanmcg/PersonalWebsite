@@ -1,125 +1,77 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  
   <url>
     <loc>/blog/post-4/</loc>
     <lastmod>2020-12-08T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/categories/</loc>
     <lastmod>2020-12-08T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/</loc>
     <lastmod>2020-12-08T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/tags/open-source/</loc>
     <lastmod>2020-12-08T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/categories/presentations/</loc>
     <lastmod>2020-12-08T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/tags/r/</loc>
     <lastmod>2020-12-08T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/categories/research/</loc>
     <lastmod>2020-12-08T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/tags/statistics/</loc>
     <lastmod>2020-12-08T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/tags/</loc>
     <lastmod>2020-12-08T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/tags/arduino/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/tags/book/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/blog/post-1/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/tags/fire-ecology/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/blog/post-2/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/tags/projects/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/categories/scholarship/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/tags/wildland-fire-science/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/about/</loc>
     <lastmod>2019-10-29T13:49:23+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/blog/</loc>
     <lastmod>2019-10-29T13:49:23+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/contact/</loc>
     <lastmod>2019-10-29T13:49:23+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/search/</loc>
     <lastmod>2019-10-29T13:49:23+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/blog/post-3/</loc>
     <lastmod>2019-10-29T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/categories/project/</loc>
     <lastmod>2019-10-29T10:07:47+06:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/categories/teaching/</loc>
     <lastmod>2019-10-29T10:07:47+06:00</lastmod>
   </url>
-  
 </urlset>

@@ -38,12 +38,14 @@ My work at NDSU built on prior interests in using fire and grazing to promote ra
 I also returned to human dimensions, studying rural landowner perceptions of fracking in the Bakken oil patch, and then again in South Africa. 
 I've since started a project on social barriers to prescribed fire use in the Northern Plains. 
 
-I've recently accepted a Research Ecologist position with the USDA Agricultural Research Service in Miles City, Montana. 
-I'm excited to continue studying wildland fire science and the ecology of rangeland grazing systems at Ft. Keogh.
+I'm currently operating as an independent scholar searching for the next step. 
+In the meantime I have been contributing to the development of landscape ecology educational resources and take advantage of opportunities to speak about integrating fire in rangeland grazing systems in the Northern Plains
 
 # Background 
 
 ## Prior positions
+
+Rangeland Ecologist, USDA Agricultural Research Service, Miles City, MT
 
 Associate Professor of Range Science, School of Natural Resource Sciences, North Dakota State University
 
