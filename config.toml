@@ -11,6 +11,13 @@ favicon = "icon.ico"
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
+  
+#### troubleshooting###
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
 
 ############################# Plugins ##############################
 [params.plugins]
@@ -131,4 +138,5 @@ link = "https://scholar.google.com/citations?user=plgOxOsAAAAJ&hl=en"
 title = "YouTube"
 icon = "ti-youtube" # themify icon : https://themify.me/themify-icons
 link = "https://www.youtube.com/playlist?list=PLKXOvaXmjIGcSHFMe2Wpsaw4yzvWR0AgQ"
+
 
