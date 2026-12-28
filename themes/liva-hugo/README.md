@@ -1,74 +1,137 @@
-<div align="center">
-  <h1><a href="https://gethugothemes.com/products/liva-hugo/">Liva Hugo Template(MIT License)</a></h1>
+<h1 align=center>Liva Hugo</h1> 
+
+<p align=center>Liva is a modern and fully customizable minimal blog theme that will help you create any kind of website whether that's personal, travel, news, photography, tech, food, or other niches. </p>
+
+<h2 align="center"> <a target="_blank" href="https://liva-hugo-site.vercel.app/" rel="nofollow">👀Demo</a> | <a  target="_blank" href="https://pagespeed.web.dev/analysis/https-liva-hugo-site-vercel-app/jyim9gl3rw?form_factor=desktop">Page Speed (90%)🚀</a>
+</h2>
+
+<p align=center>
+  <a href="https://github.com/gohugoio/hugo/releases/tag/v0.163.3" alt="Contributors">
+    <img src="https://img.shields.io/static/v1?label=min-HUGO-version&message=0.163.3&color=f00&logo=hugo" />
+  </a>
+
+  <a href="https://github.com/gethugothemes/liva-hugo/blob/master/LICENSE">
+    <img src="https://img.shields.io/github/license/gethugothemes/liva-hugo" alt="license"></a>
+
+  <img src="https://img.shields.io/github/languages/code-size/gethugothemes/liva-hugo" alt="code size">
+
+  <a href="https://github.com/gethugothemes/liva-hugo/graphs/contributors">
+    <img src="https://img.shields.io/github/contributors/gethugothemes/liva-hugo" alt="contributors"></a>
+
+  <a href="https://twitter.com/intent/follow?screen_name=gethugothemes">
+    <img src="https://img.shields.io/twitter/follow/gethugothemes?style=social&logo=twitter"
+      alt="follow on Twitter"></a>
+</p>
+
+
+<p align="center">
   <img src="https://user-images.githubusercontent.com/37659754/67829978-3984f800-fb03-11e9-82d2-a38490c6ceaf.gif" width="100%" alt="Liva Blog template by themefisher">
-</div>
+</p>
 
 
-**Liva Blog Templates -** Liva is an expedite, cozy, gorgeous responsive personal blog template. It’s  with well-planned attention for a personal blog site. It features an affluent search bar that allows your  to find out their desired blog post quickly. Moreover, beginners friendly feature allows for easy and customization. The functional features allow you the basic customization of your website effortlessly. Liva is based on the bootstrap framework and responsive to all modern devices and browsers.
-  
-**The images are only for demonstration purpose, Please don't use those images.**
+## 🔑Key Features
+- 📄 7+ Pre-Designed Pages
+- 📊 Google Analytics support
+- 🎨 CSS and JS bundle with Hugo Pipe
+- 🅱️ Bootstrap Based
+- ⚙️ Netlify settings predefined
+- ✉️ Contact form support
+- 🔍 Search by fuse.js
+- 🔄 GDPR consent enabled
+- 🚀 Google Page Speed optimized
+- 🌐 Open Graph meta tag
+- 🐦 Twitter Card meta tag
 
-## Table of Contents
+## 📄6+ Pre-Designed Pages
 
-* [Demo](#demo)
-* [Installation](#installation)
-* [Reporting Issues](#reporting-issues)
-* [Technical Support or Questions](#technical-support-or-questions-(paid))
-* [Licensing](#licensing)
-* [More Hugo Themes](https://gethugothemes.com/shop/)
+- ℹ️ About Page
+- 📄 Post Page
+- 📝 Post Single Page
+- 🗂️ Categories Page
+- 📄 Categories Single Page
+- 📞 Contact Page
 
-## Demo
 
-[Live Preview](http://demo.themefisher.com/liva-hugo/)
 
-## Installation
+## 🔧Local development
 
-Navigate to your themes folder in your Hugo site and use the following commands:
+```bash
+# clone the repository
+git clone git@github.com:gethugothemes/liva-hugo.git
 
-**Note : You must use `hugo-extended` version to compile SCSS**
+# setup project
+$ npm run project-setup
 
+# Start local dev server
+$ npm run dev
 ```
-  $ mkdir themes
-  $ cd themes
-  $ git clone https://github.com/themefisher/liva-hugo.git
-```
 
-## Issues
+Or Check out [Full Documentation](https://docs.gethugothemes.com/liva/?ref=github).
 
-We use GitHub Issues as the official bug tracker for the **Liva Theme.** Please Search [existing issues](https://github.com/themefisher/liva-hugo/issues). It’s possible someone has already reported the same problem.
 
-If your problem or idea is not addressed yet, [open a new issue](https://github.com/themefisher/liva-hugo/issues/new)
+<!-- edit with sitepins -->
 
-## Technical Support or Questions (Paid)
+## 📝 Edit Content with CMS
 
-If you have questions or need help integrating the product please [contact us](mailto:mehedi@themefisher.com) instead of opening an issue.
+This template comes pre-configured with [**Sitepins**](https://sitepins.com/?aff=ghtgithub), a Git-based Headless CMS designed for seamless content management. You can update your website’s text, images, and configuration without touching a single line of code.
 
-## Licensing
+**How to get started:**
 
-- Copyright 2020 Designed by [Themefisher](https://themefisher.com/) & Developed by [Gethugothemes](https://gethugothemes.com/)
-- Licensed under MIT (https://github.com/themefisher/liva-hugo/blob/master/LICENSE)
+Click the Edit with Sitepins button below and follow the on-screen instructions to start editing your content visually.
 
-### Donate Us (Author) 
-This project needs you! If you would like to support this project's further development, the creator of this project or the continuous maintenance of this project, feel free to donate. Your donation is highly appreciated . Thank you!
+  <a target="_blank" href="https://app.sitepins.com/new/clone?name=Liva%20Hugo&repository=https://github.com/gethugothemes/liva-hugo/?aff=ghtgithub">
+    <img src="https://sitepins.com/button.svg" alt="Edit with Sitepins">
+  </a>
 
-* **[Donate $10](https://www.paypal.me/themefisher/10USD)**: Thank's for creating this project, here's a tea (or some juice) for you!
-* **[Donate $20](https://www.paypal.me/themefisher/20USD)**: Wow, I am stunned. Let me take you to the movies!
-* **[Donate $30](https://www.paypal.me/themefisher/30USD)**: I really appreciate your work, let's grab some lunch!
-* **[Donate $40](https://www.paypal.me/themefisher/40USD)**: That's some awesome stuff you did right there, dinner is on me!
-* **[Donate $50](https://www.paypal.me/themefisher/50USD)**: I really really want to support this project, great job!
-* **[Donate $100](https://www.paypal.me/themefisher/100USD)**: You are the man! This project saved me hours (if not days) of struggle and hard work, simply awesome!
-* **[Donate $1500](https://www.paypal.me/themefisher/1500USD)**: Go buddy, buy Macbook Pro for yourself!
 
-Of course, you can also choose what you want to donate, all donations are awesome !
+<!-- reporting issue -->
+## 🐞Reporting Issues
 
-## Premium Themes
+We use GitHub Issues as the official bug tracker for the liva Template. Please Search [existing
+issues](https://github.com/gethugothemes/liva-hugo/issues). Someone may have already reported the same problem.
+If your problem or idea has not been addressed yet, feel free to [open a new
+issue](https://github.com/gethugothemes/liva-hugo/issues).
 
-| [![Mega-Bundle-HUGO](https://gethugothemes.com/wp-content/uploads/edd/2019/09/Mega-Bundle-HUGO.png)](https://themefisher.com/products/hugo-mega-bundle/) | [![galaxy](https://gethugothemes.com/wp-content/uploads/edd/2020/04/galaxy.png)](https://gethugothemes.com/products/galaxy/) | [![logbook](https://gethugothemes.com/wp-content/uploads/edd/2020/03/logbook-hugo.jpg)](https://gethugothemes.com/products/logbook-hugo/) |
+## 📱Submit Your Website To Our Showcase
+
+Are you using Liva Hugo theme? Submit it to our [showcase](https://gethugothemes.com/showcase). 
+
+Our showcase aims to demonstrate to the world what amazing websites people like you have created utilizing our Hugo themes and to show that Hugo has tremendous capabilities as a Static Site Generator. 
+
+[Submit](https://gethugothemes.com/showcase?submit=show) your Liva Hugo powered website.
+
+<!-- licence -->
+## 📄License
+
+Copyright &copy; Designed by [Themefisher](https://themefisher.com) & Developed by
+[Gethugothemes](https://gethugothemes.com)
+
+**Code License:** Released under the [MIT](https://github.com/gethugothemes/liva-hugo/blob/master/LICENSE) license.
+
+**Image license:** The images are only for demonstration purposes. They have their licenses. We don't have permission to
+share those images.
+
+<!-- resources -->
+## 🙏Special Thanks
+
+- [Bootstrap](https://getbootstrap.com)
+- [Jquery](https://jquery.com)
+- [Themify Icons](https://themify.me/themify-icons)
+- [Slick Slider](https://kenwheeler.github.io/slick)
+- [Venobox](https://veno.es/venobox)
+- [Fuse Js](https://fusejs.io/)
+- [Google Fonts](https://fonts.google.com/)
+- [All Contributors](https://github.com/gethugothemes/liva-hugo/graphs/contributors)
+
+## 👨‍💻Hire Us
+
+Besides developing unique, blazing-fast Hugo themes, we also provide customized services. We specialize in creating affordable, high-quality static websites based on Hugo.
+
+If you need to customize the theme or complete website development from scratch, you can hire us. **Check Our
+[Services](https://gethugothemes.com/services/?utm_source=liva_github&utm_medium=referral&utm_campaign=github_theme_readme)**
+
+## 💎Premium Themes By Us
+
+| [![Mega-Bundle-HUGO](https://assets.teamosis.com/thumbs/bundle.png?)](https://gethugothemes.com/bundle/?utm_source=liva_github&utm_medium=referral&utm_campaign=github_theme_readme) | [![Parsa](https://assets.teamosis.com/thumbs/parsa.png)](https://gethugothemes.com/products/parsa/) | [![Logbook](https://assets.teamosis.com/thumbs/logbook.png)](https://gethugothemes.com/products/logbook/) |
 |:---:|:---:|:---:|
-| **Hugo Mega Bundle**  | **Galaxy**  | **LogBook**  |
-| [![gojournal](https://gethugothemes.com/wp-content/uploads/edd/2020/04/GoJournal-hugo.png)](https://gethugothemes.com/products/gojournal-hugo/) | [![gofolium](https://gethugothemes.com/wp-content/uploads/2020/03/gofolium.png)](https://gethugothemes.com/products/gofolium-hugo/) | [![biztrox](https://gethugothemes.com/wp-content/uploads/2019/12/Biztrox.png)](https://gethugothemes.com/products/hugo-business-theme/) |
-| **GoJournal** | **GoFolium** | **Biztrox** |
-| [![northendlab](https://gethugothemes.com/wp-content/uploads/2019/11/Blogplate-Blog-Template.png)](https://gethugothemes.com/products/northendlab/) | [![Parsa](https://gethugothemes.com/wp-content/uploads/edd/2019/07/parsa-768x576.jpg)](https://gethugothemes.com/products/parsa-hugo-theme/) | [![Kross](https://gethugothemes.com/wp-content/uploads/edd/2019/07/kross-portfolio-template.jpg)](https://gethugothemes.com/products/kross-hugo-theme/) |
-| **Northendlab** | **Parsa** | **Kross** |
-| [![revolve](https://gethugothemes.com/wp-content/uploads/edd/2019/11/revolve.jpg)](https://gethugothemes.com/products/revolve-hugo/) | [![Phantom](https://gethugothemes.com/wp-content/uploads/edd/2019/06/Phantom.jpg)](https://gethugothemes.com/products/phantom-hugo-theme/) | [![all](https://gethugothemes.com/wp-content/uploads/2019/12/get-more-hugo-themes.png)](https://gethugothemes.com/shop/) |
-| **Revolve** | **Phantom** | **More Hugo Themes** |
+| **Get 68+ Premium Hugo Themes Bundle** | **Parsa**  | **Logbook**  |
