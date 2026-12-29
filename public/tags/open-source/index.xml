@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>Open-Source on Liva | Personal blog template</title>
-		<link>/tags/open-source/</link>
-		<description>Recent content in Open-Source on Liva | Personal blog template</description>
+		<title>Open-Source on Devan Allen McGranahan | Personal website</title>
+		<link>//localhost:1313/tags/open-source/</link>
+		<description>Recent content in Open-Source on Devan Allen McGranahan | Personal website</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
 		
@@ -12,19 +12,19 @@
 		
 			<lastBuildDate>Sun, 22 Nov 2020 10:07:47 +0600</lastBuildDate>
 		
-			<atom:link href="/tags/open-source/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="//localhost:1313/tags/open-source/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Fire Science DIY</title>
-				<link>/blog/post-2/</link>
+				<link>//localhost:1313/blog/post-2/</link>
 				<pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
-				<guid>/blog/post-2/</guid>
+				<guid>//localhost:1313/blog/post-2/</guid>
 				<description>&lt;p&gt;&lt;a href=&#34;http://diyfirescience.info&#34;&gt;FireScienceDIY&lt;/a&gt; contains resources for open-source solutions in wildland fire science.&#xA;Materials include:&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>IntroRangeR</title>
-				<link>/blog/post-3/</link>
+				<link>//localhost:1313/blog/post-3/</link>
 				<pubDate>Tue, 29 Oct 2019 10:07:47 +0600</pubDate>
-				<guid>/blog/post-3/</guid>
+				<guid>//localhost:1313/blog/post-3/</guid>
 				<description>&lt;p&gt;&lt;a href=&#34;https://introranger.org&#34;&gt;IntroRangeR&lt;/a&gt; is a fully-online introductory course in the &lt;a href=&#34;https://cran.r-project.org/&#34;&gt;R&lt;/a&gt; statistical environment.&#xA;It is designed primarily to get graduate students in ecology and plant &amp;amp; agricultural sciences started in using R for data manipulation, presentation, and analysis.&lt;/p&gt;</description>
 			</item>
 	</channel>
