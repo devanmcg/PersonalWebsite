@@ -1,3 +1,7 @@
+@use "sass:color";
+@use "../mixins";
+@use "../variables";
+
 /* card */
 .card {
   border: 0;
@@ -18,7 +22,7 @@
   .card-title {
     margin-left: -10%;
 
-    @include tablet {
+    @include mixins.tablet {
       margin-left: 0;
       font-size: 30px;
     }
@@ -43,7 +47,7 @@
             position: absolute;
             padding: 0;
             border: 0;
-            background: $border-color;
+            background: variables.$border-color;
             color: transparent;
             overflow: hidden;
             width: 1px;
@@ -53,7 +57,7 @@
 
           &.slick-active {
             button {
-              background: $primary-color;
+              background: variables.$primary-color;
               width: 6px;
               left: -2px;
             }
@@ -83,7 +87,7 @@
             position: absolute;
             padding: 0;
             border: 0;
-            background: $border-color;
+            background: variables.$border-color;
             color: transparent;
             overflow: hidden;
             width: 100%;
@@ -92,7 +96,7 @@
 
           &.slick-active {
             button {
-              background: $primary-color;
+              background: variables.$primary-color;
               top: -2px;
               height: 5px;
             }
@@ -122,11 +126,11 @@
 
 .small-post-border {
   &:not(:last-child) {
-    border-right: 1px solid $border-color;
+    border-right: 1px solid variables.$border-color;
 
-    @include desktop {
+    @include mixins.desktop {
       border-right: 0;
-      border-bottom: 1px solid $border-color;
+      border-bottom: 1px solid variables.$border-color;
       margin-bottom: 20px;
       padding-bottom: 20px;
     }
@@ -137,7 +141,7 @@
 .widgets {
   padding-left: 25px;
   border-left: 1px solid #eee;
-  @include desktop {
+  @include mixins.desktop {
     padding-left: 0;
     border-left: 0;
   }
@@ -148,8 +152,8 @@
 
   &-title {
     display: inline-block;
-    border-top: .5px solid $primary-color;
-    border-bottom: .5px solid $primary-color;
+    border-top: .5px solid variables.$primary-color;
+    border-bottom: .5px solid variables.$primary-color;
     padding: 10px 0;
     margin-bottom: 20px;
   }
@@ -158,10 +162,10 @@
     margin-bottom: 10px;
 
     a {
-      color: $text-color;
+      color: variables.$text-color;
 
       &:hover {
-        color: $primary-color;
+        color: variables.$primary-color;
       }
     }
   }
@@ -172,13 +176,13 @@
     a {
       height: 35px;
       width: 35px;
-      background: $primary-color;
-      color: $white;
+      background: variables.$primary-color;
+      color: variables.$white;
       display: block;
       line-height: 35px;
 
       &:hover {
-        color: $white;
+        color: variables.$white;
       }
     }
   }
@@ -195,13 +199,13 @@
       width: 40px;
       height: 40px;
       text-align: center;
-      color: $primary-color;
+      color: variables.$primary-color;
       border-top: 0;
       border-bottom: 0;
 
       &:hover {
-        background: $primary-color;
-        color: $white;
+        background: variables.$primary-color;
+        color: variables.$white;
       }
     }
 
@@ -214,9 +218,9 @@
 
     &.active {
       .page-link {
-        background: $white;
-        color: $text-color;
-        border: 1px solid $primary-color;
+        background: variables.$white;
+        color: variables.$text-color;
+        border: 1px solid variables.$primary-color;
       }
     }
   }
@@ -259,11 +263,11 @@
       &::before {
         position: absolute;
         content: "\e71b";
-        font-family: $icon-font;
+        font-family: variables.$icon-font;
         font-size: 14px;
         left: 0;
         top: 1px;
-        color: $primary-color;
+        color: variables.$primary-color;
         transition: .3s ease;
       }
     }
@@ -285,11 +289,11 @@
     }
 
     thead {
-      background: darken($color: $gray, $amount: 2);
+      background: color.adjust($color: variables.$gray, $lightness: -2);
     }
 
     tbody {
-      background: $gray;
+      background: variables.$gray;
 
       td {
         text-align: left !important;
@@ -300,12 +304,12 @@
 
   blockquote {
     padding: 20px;
-    background: $gray;
-    border-left: 3px solid $primary-color;
+    background: variables.$gray;
+    border-left: 3px solid variables.$primary-color;
 
     p {
       margin-bottom: 0;
-      color: $text-color-dark;
+      color: variables.$text-color-dark;
       font-style: italic !important;
     }
   }
@@ -313,7 +317,7 @@
 
   pre {
     padding: 10px 20px;
-    background: $gray;
+    background: variables.$gray;
 
     code {
       border: 0;
@@ -323,7 +327,7 @@
   }
 
   a {
-    color: $primary-color;
+    color: variables.$primary-color;
 
     &:hover {
       text-decoration: underline;
@@ -332,8 +336,8 @@
 
   code {
     padding: 3px 5px;
-    background: $gray;
-    border: 1px solid $border-color;
+    background: variables.$gray;
+    border: 1px solid variables.$border-color;
     border-radius: 3px;
     // color: $text-color-dark;
   }
@@ -341,9 +345,9 @@
 }
 
 footer a {
-  @extend .text-dark;
+  color: #343a40 !important;
   &:hover {
-    color: $primary-color !important;
+    color: variables.$primary-color !important;
     text-decoration: underline;
   }
 }

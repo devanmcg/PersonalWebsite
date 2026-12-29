@@ -1,34 +1,36 @@
+@use "variables";
+
 /*  typography */
 @import url('https://fonts.googleapis.com/css?family=Raleway:300,400,500,600,700&display=swap');
 
 body {
   line-height: 1.4;
-  font-family: $primary-font;
+  font-family: variables.$primary-font;
   -webkit-font-smoothing: antialiased;
   font-size: 15px;
-  color: $text-color;
+  color: variables.$text-color;
 }
 
 p, .paragraph {
   font-weight: 400;
-  color: $text-color;
+  color: variables.$text-color;
   font-size: 15px;
   line-height: 1.7;
-  font-family: $primary-font;
+  font-family: variables.$primary-font;
 }
 
 .h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 {
-  color: $text-color-dark;
+  color: variables.$text-color-dark;
   font-weight: 700;
   line-height: 1.3 !important;
   &:not([class^='ti-']) {
-    font-family: $primary-font;
+    font-family: variables.$primary-font;
   }
 }
 
 a{
   &.h1,&.h2,&.h3,&.h4,&.h5,&.h6{
-    color: $text-color-dark;
+    color: variables.$text-color-dark;
   }
 }
 

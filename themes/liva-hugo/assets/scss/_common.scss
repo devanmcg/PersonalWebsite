@@ -1,11 +1,14 @@
+@use "sass:color";
+@use "variables";
+
 body {
-  background-color: $body-color;
+  background-color: variables.$body-color;
   overflow-x: hidden;
 }
 
 ::selection {
-  background: lighten($color: $primary-color, $amount: 10);
-  color: $white;
+  background: color.adjust($color: variables.$primary-color, $lightness: 10);
+  color: variables.$white;
 }
 
 /* preloader */
@@ -37,7 +40,7 @@ a:focus {
 }
 
 a.text-primary:hover{
-  color: $primary-color !important;
+  color: variables.$primary-color !important;
 }
 
 a,
@@ -52,7 +55,7 @@ select {
 }
 
 a:hover {
-  color: $primary-color;
+  color: variables.$primary-color;
 }
 
 .slick-slide {
@@ -80,7 +83,7 @@ a:hover {
 }
 
 .border-primary {
-  border-color: $border-color !important;
+  border-color: variables.$border-color !important;
 }
 
 /* overlay */
@@ -95,7 +98,7 @@ a:hover {
     width: 100%;
     top: 0;
     left: 0;
-    background: $black;
+    background: variables.$black;
     opacity: .5;
   }
 }
@@ -109,27 +112,27 @@ a:hover {
 }
 
 .bg-primary {
-  background: $primary-color !important;
+  background: variables.$primary-color !important;
 }
 
 .text-primary {
-  color: $primary-color !important;
+  color: variables.$primary-color !important;
 }
 
 .text-dark {
-  color: $text-color-dark !important;
+  color: variables.$text-color-dark !important;
 }
 a.text-dark:focus,
 a.text-dark:hover {
-  color: $primary-color !important;
+  color: variables.$primary-color !important;
 }
 
 .text-light {
-  color: $text-color-light !important;
+  color: variables.$text-color-light !important;
 }
 
 .text-color {
-  color: $text-color;
+  color: variables.$text-color;
 }
 
 .mb-10 {
@@ -181,7 +184,7 @@ a.text-dark:hover {
 }
 
 .border-primary {
-  border-color: $primary-color !important;
+  border-color: variables.$primary-color !important;
 }
 
 .font-weight-medium{
@@ -195,7 +198,7 @@ a.text-dark:hover {
   &:focus{
     box-shadow: none;
     outline: 0;
-    border-color: $primary-color;
+    border-color: variables.$primary-color;
   }
   &::placeholder {
     font-size: 13px;
@@ -207,5 +210,5 @@ textarea.form-control{
 }
 
 a.bg-primary:focus, a.bg-primary:hover, button.bg-primary:focus, button.bg-primary:hover{
-  background: $primary-color !important;
+  background: variables.$primary-color !important;
 }

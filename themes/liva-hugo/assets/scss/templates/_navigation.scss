@@ -1,3 +1,6 @@
+@use "../mixins";
+@use "../variables";
+
 .nav-item{
   margin: 0;
 
@@ -7,9 +10,9 @@
 }
 
 .navbar-white .navbar-nav .nav-link {
-  color: $text-color-dark;
+  color: variables.$text-color-dark;
   &:hover{
-    color: $primary-color;
+    color: variables.$primary-color;
   }
 }
 
@@ -19,14 +22,14 @@
 
 .mobile-view{
   display: none;
-  @include desktop {
+  @include mixins.desktop {
     display: block;
   }
 }
 
 .desktop-view{
   display: block;
-  @include desktop {
+  @include mixins.desktop {
     display: none;
   }
 }
@@ -35,8 +38,8 @@
 .search-btn {
   border: 0;
   background: transparent;
-  border-right: 1px solid $border-color;
-  border-left: 1px solid $border-color;
+  border-right: 1px solid variables.$border-color;
+  border-left: 1px solid variables.$border-color;
 }
 
 .search-wrapper {
@@ -60,7 +63,7 @@
   height: 100%;
   width: 100%;
   border: 0;
-  background: $white;
+  background: variables.$white;
   font-size: 20px;
   padding: 0;
 

@@ -9,16 +9,16 @@ VERSION:	Versoin Number
 [TABLE OF CONTENTS]
 -------------------------------------------------------------------*/
 
-@import 'variables';
+@use 'variables';
 
-@import 'mixins';
+@use 'mixins';
 
-@import 'typography';
+@use 'typography';
 
-@import 'buttons';
+@use 'buttons';
 
-@import 'common';
+@use 'common';
 
-@import 'templates/navigation.scss';
+@use 'templates/navigation.scss';
 
-@import 'templates/main.scss';
+@use 'templates/main.scss';

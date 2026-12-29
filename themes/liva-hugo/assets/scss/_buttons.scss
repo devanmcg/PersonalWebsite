@@ -1,8 +1,10 @@
+@use "variables";
+
 /* Button style */
 .btn {
   font-size: 14px;
   font-weight: 500;
-  font-family: $primary-font;
+  font-family: variables.$primary-font;
   text-transform: capitalize;
   padding: 10px 15px;
   border-radius: 0;
@@ -20,30 +22,30 @@
 }
 
 .btn-primary {
-  background: $primary-color;
-  color: $white;
-  border-color: $primary-color;
+  background: variables.$primary-color;
+  color: variables.$white;
+  border-color: variables.$primary-color;
 
   &:active,
   &:hover,
   &.focus,
   &.active {
-    background: $primary-color !important;
-    border-color: $primary-color !important;
+    background: variables.$primary-color !important;
+    border-color: variables.$primary-color !important;
   }
 }
 
 .btn-outline-primary {
   background: transparent;
-  color: $text-color-dark;
-  border-color: $primary-color;
+  color: variables.$text-color-dark;
+  border-color: variables.$primary-color;
 
   &:active,
   &:hover,
   &.focus,
   &.active {
-    background: $primary-color !important;
-    border-color: $primary-color !important;
-    color: $white;
+    background: variables.$primary-color !important;
+    border-color: variables.$primary-color !important;
+    color: variables.$white;
   }
 }
