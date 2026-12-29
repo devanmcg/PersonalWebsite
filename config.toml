@@ -14,10 +14,8 @@ favicon = "icon.ico"
   
 #### troubleshooting###
 
-[markup]
-  [markup.goldmark]
-    [markup.goldmark.renderer]
-      unsafe = true
+[markup.goldmark.renderer]
+unsafe = true
 
 ############################# Plugins ##############################
 [params.plugins]
@@ -145,7 +143,7 @@ link = "https://www.youtube.com/playlist?list=PLKXOvaXmjIGcSHFMe2Wpsaw4yzvWR0AgQ
 
 [module.hugoVersion]
 extended = true
-min = "0.173.2"
+min = "0.163.3"
 
 [[module.imports]]
 path = "github.com/gethugothemes/hugo-modules/images"
