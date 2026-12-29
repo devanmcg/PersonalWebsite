@@ -4,7 +4,7 @@ date: 2020-11-22T10:07:47+06:00
 draft: false
 
 # post thumb
-image: "public/images/featured-post/BookCoverSquare.png"
+image: "images/featured-post/BookCoverSquare.png"
 
 # meta description
 description: "Fire-Dependent Ecosystems"
