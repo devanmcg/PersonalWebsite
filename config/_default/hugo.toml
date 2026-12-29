@@ -1,6 +1,6 @@
 ######################## default configuration ####################
 baseURL = "/"
-title = "Liva | Personal blog template"
+title = "Devan Allen McGranahan | Personal website"
 theme = "liva-hugo"
 summaryLength = "10"
 pagination.pagerSize = 6
