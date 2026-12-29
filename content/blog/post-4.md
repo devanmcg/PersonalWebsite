@@ -11,12 +11,11 @@ description: "this is meta description"
 
 # taxonomies
 categories: 
-  - "Research"
-  - "Presentations"
+  - "Webinar"
 tags:
-  - "R"
-  - "statistics"
-  - "open-source"
+  - "Pyric herbivory"
+  - "Livestock production"
+  - "Rx fire"
 
 # post type
 type: "post"

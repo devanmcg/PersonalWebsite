@@ -35,27 +35,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Open-Source</title>
-				<link>/tags/open-source/</link>
-				<pubDate>Tue, 08 Dec 2020 10:07:47 +0600</pubDate>
-				<guid>/tags/open-source/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>R</title>
-				<link>/tags/r/</link>
-				<pubDate>Tue, 08 Dec 2020 10:07:47 +0600</pubDate>
-				<guid>/tags/r/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Statistics</title>
-				<link>/tags/statistics/</link>
-				<pubDate>Tue, 08 Dec 2020 10:07:47 +0600</pubDate>
-				<guid>/tags/statistics/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Arduino</title>
 				<link>/tags/arduino/</link>
 				<pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
@@ -77,6 +56,13 @@
 				<description></description>
 			</item>
 			<item>
+				<title>Open-Source</title>
+				<link>/tags/open-source/</link>
+				<pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
+				<guid>/tags/open-source/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Projects</title>
 				<link>/tags/projects/</link>
 				<pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
@@ -84,10 +70,24 @@
 				<description></description>
 			</item>
 			<item>
+				<title>R</title>
+				<link>/tags/r/</link>
+				<pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
+				<guid>/tags/r/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Wildland Fire Science</title>
 				<link>/tags/wildland-fire-science/</link>
 				<pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
 				<guid>/tags/wildland-fire-science/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Statistics</title>
+				<link>/tags/statistics/</link>
+				<pubDate>Tue, 29 Oct 2019 10:07:47 +0600</pubDate>
+				<guid>/tags/statistics/</guid>
 				<description></description>
 			</item>
 	</channel>

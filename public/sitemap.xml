@@ -35,21 +35,6 @@
     <loc>/blog/post-4/</loc>
     <lastmod>2020-12-08T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>/tags/open-source/</loc>
-    <lastmod>2020-12-08T10:07:47+06:00</lastmod>
-  </url><url>
-    <loc>/categories/presentations/</loc>
-    <lastmod>2020-12-08T10:07:47+06:00</lastmod>
-  </url><url>
-    <loc>/tags/r/</loc>
-    <lastmod>2020-12-08T10:07:47+06:00</lastmod>
-  </url><url>
-    <loc>/categories/research/</loc>
-    <lastmod>2020-12-08T10:07:47+06:00</lastmod>
-  </url><url>
-    <loc>/tags/statistics/</loc>
-    <lastmod>2020-12-08T10:07:47+06:00</lastmod>
-  </url><url>
     <loc>/tags/arduino/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
   </url><url>
@@ -65,7 +50,16 @@
     <loc>/blog/post-2/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
   </url><url>
+    <loc>/tags/open-source/</loc>
+    <lastmod>2020-11-22T10:07:47+06:00</lastmod>
+  </url><url>
     <loc>/tags/projects/</loc>
+    <lastmod>2020-11-22T10:07:47+06:00</lastmod>
+  </url><url>
+    <loc>/tags/r/</loc>
+    <lastmod>2020-11-22T10:07:47+06:00</lastmod>
+  </url><url>
+    <loc>/categories/research/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
   </url><url>
     <loc>/categories/scholarship/</loc>
@@ -90,6 +84,9 @@
     <lastmod>2019-10-29T10:07:47+06:00</lastmod>
   </url><url>
     <loc>/categories/project/</loc>
+    <lastmod>2019-10-29T10:07:47+06:00</lastmod>
+  </url><url>
+    <loc>/tags/statistics/</loc>
     <lastmod>2019-10-29T10:07:47+06:00</lastmod>
   </url><url>
     <loc>/categories/teaching/</loc>
