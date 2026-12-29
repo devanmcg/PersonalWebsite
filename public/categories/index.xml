@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Categories on Devan Allen McGranahan | Personal website</title>
-		<link>//localhost:1313/categories/</link>
+		<link>/categories/</link>
 		<description>Recent content in Categories on Devan Allen McGranahan | Personal website</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,40 +12,40 @@
 		
 			<lastBuildDate>Wed, 28 May 2025 10:07:47 +0600</lastBuildDate>
 		
-			<atom:link href="//localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="/categories/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Webinar</title>
-				<link>//localhost:1313/categories/webinar/</link>
+				<link>/categories/webinar/</link>
 				<pubDate>Wed, 28 May 2025 10:07:47 +0600</pubDate>
-				<guid>//localhost:1313/categories/webinar/</guid>
+				<guid>/categories/webinar/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Research</title>
-				<link>//localhost:1313/categories/research/</link>
+				<link>/categories/research/</link>
 				<pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
-				<guid>//localhost:1313/categories/research/</guid>
+				<guid>/categories/research/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Scholarship</title>
-				<link>//localhost:1313/categories/scholarship/</link>
+				<link>/categories/scholarship/</link>
 				<pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
-				<guid>//localhost:1313/categories/scholarship/</guid>
+				<guid>/categories/scholarship/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Project</title>
-				<link>//localhost:1313/categories/project/</link>
+				<link>/categories/project/</link>
 				<pubDate>Tue, 29 Oct 2019 10:07:47 +0600</pubDate>
-				<guid>//localhost:1313/categories/project/</guid>
+				<guid>/categories/project/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Teaching</title>
-				<link>//localhost:1313/categories/teaching/</link>
+				<link>/categories/teaching/</link>
 				<pubDate>Tue, 29 Oct 2019 10:07:47 +0600</pubDate>
-				<guid>//localhost:1313/categories/teaching/</guid>
+				<guid>/categories/teaching/</guid>
 				<description></description>
 			</item>
 	</channel>

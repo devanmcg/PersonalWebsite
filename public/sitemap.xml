@@ -2,91 +2,91 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>//localhost:1313/</loc>
+    <loc>/</loc>
     <lastmod>2026-12-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/about/2026-12-28-embers-of-insight/</loc>
+    <loc>/about/2026-12-28-embers-of-insight/</loc>
     <lastmod>2026-12-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/categories/</loc>
+    <loc>/categories/</loc>
     <lastmod>2025-05-28T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/blog/post-5/</loc>
+    <loc>/blog/post-5/</loc>
     <lastmod>2025-05-28T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/livestock-production/</loc>
+    <loc>/tags/livestock-production/</loc>
     <lastmod>2025-05-28T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/pyric-herbivory/</loc>
+    <loc>/tags/pyric-herbivory/</loc>
     <lastmod>2025-05-28T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/rx-fire/</loc>
+    <loc>/tags/rx-fire/</loc>
     <lastmod>2025-05-28T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/</loc>
+    <loc>/tags/</loc>
     <lastmod>2025-05-28T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/categories/webinar/</loc>
+    <loc>/categories/webinar/</loc>
     <lastmod>2025-05-28T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/blog/post-4/</loc>
+    <loc>/blog/post-4/</loc>
     <lastmod>2020-12-08T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/arduino/</loc>
+    <loc>/tags/arduino/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/book/</loc>
+    <loc>/tags/book/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/blog/post-1/</loc>
+    <loc>/blog/post-1/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/fire-ecology/</loc>
+    <loc>/tags/fire-ecology/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/blog/post-2/</loc>
+    <loc>/blog/post-2/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/open-source/</loc>
+    <loc>/tags/open-source/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/projects/</loc>
+    <loc>/tags/projects/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/r/</loc>
+    <loc>/tags/r/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/categories/research/</loc>
+    <loc>/categories/research/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/categories/scholarship/</loc>
+    <loc>/categories/scholarship/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/wildland-fire-science/</loc>
+    <loc>/tags/wildland-fire-science/</loc>
     <lastmod>2020-11-22T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/about/</loc>
+    <loc>/about/</loc>
     <lastmod>2019-10-29T13:49:23+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/blog/</loc>
+    <loc>/blog/</loc>
     <lastmod>2019-10-29T13:49:23+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/contact/</loc>
+    <loc>/contact/</loc>
     <lastmod>2019-10-29T13:49:23+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/search/</loc>
+    <loc>/search/</loc>
     <lastmod>2019-10-29T13:49:23+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/blog/post-3/</loc>
+    <loc>/blog/post-3/</loc>
     <lastmod>2019-10-29T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/categories/project/</loc>
+    <loc>/categories/project/</loc>
     <lastmod>2019-10-29T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/statistics/</loc>
+    <loc>/tags/statistics/</loc>
     <lastmod>2019-10-29T10:07:47+06:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/categories/teaching/</loc>
+    <loc>/categories/teaching/</loc>
     <lastmod>2019-10-29T10:07:47+06:00</lastmod>
   </url>
 </urlset>

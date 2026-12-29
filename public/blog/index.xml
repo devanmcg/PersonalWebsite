@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>blog on Devan Allen McGranahan | Personal website</title>
-		<link>//localhost:1313/blog/</link>
+		<link>/blog/</link>
 		<description>Recent content in blog on Devan Allen McGranahan | Personal website</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,40 +12,40 @@
 		
 			<lastBuildDate>Wed, 28 May 2025 10:07:47 +0600</lastBuildDate>
 		
-			<atom:link href="//localhost:1313/blog/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="/blog/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Embers of Insight: Patch-burn grazing 2.0</title>
-				<link>//localhost:1313/blog/post-5/</link>
+				<link>/blog/post-5/</link>
 				<pubDate>Wed, 28 May 2025 10:07:47 +0600</pubDate>
-				<guid>//localhost:1313/blog/post-5/</guid>
+				<guid>/blog/post-5/</guid>
 				<description>&lt;p&gt;I gave a webinar co-hosted by the Great Plains and Canada Prairies Fire Science Exchanges that is available on YouTube:&#xA;&lt;a href=&#34;https://youtu.be/Gk0BolUl1bc?si=RhsFUScc1TeYJCO6&#34;&gt;Patch-burn grazing 2.0: Benefits of prescribed fire for livestock production in the Northern Great Plains&lt;/a&gt;.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Benefits of patch-burning to the livestock producer</title>
-				<link>//localhost:1313/blog/post-4/</link>
+				<link>/blog/post-4/</link>
 				<pubDate>Tue, 08 Dec 2020 10:07:47 +0600</pubDate>
-				<guid>//localhost:1313/blog/post-4/</guid>
+				<guid>/blog/post-4/</guid>
 				<description>&lt;p&gt;I gave a presentation to the 2020 Nebraska Prescribed Fire Council meeting.&#xA;&lt;a href=&#34;https://github.com/devanmcg/PersonalWebsite/raw/main/public/images/NebraskaRxFireConference2020.pdf&#34;&gt;A &lt;tt&gt;.pdf&lt;/tt&gt; of this talk is available on GitHub&lt;/a&gt;.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Ecology of Fire-Dependent Ecosystems</title>
-				<link>//localhost:1313/blog/post-1/</link>
+				<link>/blog/post-1/</link>
 				<pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
-				<guid>//localhost:1313/blog/post-1/</guid>
+				<guid>/blog/post-1/</guid>
 				<description>&lt;p&gt;The fire ecology canon has another entry.&#xA;&lt;strong&gt;Ecology of Fire-Dependent Ecosystems:&lt;/strong&gt; &lt;em&gt;Wildland Fire Science, Policy, and Management&lt;/em&gt;&lt;br&gt;&#xA;A new textbook by Carissa Wonkka and myself is &lt;a href=&#34;https://www.routledge.com/Ecology-of-Fire-Dependent-Ecosystems-Wildland-Fire-Science-Policy-and/McGranahan-Wonkka/p/book/9781138597150&#34;&gt;now available for purchase&lt;/a&gt;.&#xA;Several nice folks have said a lot of nice things about it, so you should check it out!&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Fire Science DIY</title>
-				<link>//localhost:1313/blog/post-2/</link>
+				<link>/blog/post-2/</link>
 				<pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
-				<guid>//localhost:1313/blog/post-2/</guid>
+				<guid>/blog/post-2/</guid>
 				<description>&lt;p&gt;&lt;a href=&#34;http://diyfirescience.info&#34;&gt;FireScienceDIY&lt;/a&gt; contains resources for open-source solutions in wildland fire science.&#xA;Materials include:&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>IntroRangeR</title>
-				<link>//localhost:1313/blog/post-3/</link>
+				<link>/blog/post-3/</link>
 				<pubDate>Tue, 29 Oct 2019 10:07:47 +0600</pubDate>
-				<guid>//localhost:1313/blog/post-3/</guid>
+				<guid>/blog/post-3/</guid>
 				<description>&lt;p&gt;&lt;a href=&#34;https://introranger.org&#34;&gt;IntroRangeR&lt;/a&gt; is a fully-online introductory course in the &lt;a href=&#34;https://cran.r-project.org/&#34;&gt;R&lt;/a&gt; statistical environment.&#xA;It is designed primarily to get graduate students in ecology and plant &amp;amp; agricultural sciences started in using R for data manipulation, presentation, and analysis.&lt;/p&gt;</description>
 			</item>
 	</channel>
