@@ -23,7 +23,7 @@ tags:
 type: "post"
 ---
 
-[FireScienceDIY](http://diyfirescience.net) contains resources for open-source solutions in wildland fire science.
+[FireScienceDIY](https://diyfirescience.net) contains resources for open-source solutions in wildland fire science.
 Materials include:
 
 * Descriptions of DIY thermocouple dataloggers based on Arduino microcontrollers 
