@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Arduino on Devan Allen McGranahan</title>
-		<link>//localhost:1313/tags/arduino/</link>
+		<link>/tags/arduino/</link>
 		<description>Recent content in Arduino on Devan Allen McGranahan</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Sun, 22 Nov 2020 10:07:47 +0600</lastBuildDate>
 		
-			<atom:link href="//localhost:1313/tags/arduino/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="/tags/arduino/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Fire Science DIY</title>
-				<link>//localhost:1313/blog/post-2/</link>
+				<link>/blog/post-2/</link>
 				<pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
-				<guid>//localhost:1313/blog/post-2/</guid>
+				<guid>/blog/post-2/</guid>
 				<description>&lt;p&gt;&lt;a href=&#34;http://diyfirescience.info&#34;&gt;FireScienceDIY&lt;/a&gt; contains resources for open-source solutions in wildland fire science.&#xA;Materials include:&lt;/p&gt;</description>
 			</item>
 	</channel>

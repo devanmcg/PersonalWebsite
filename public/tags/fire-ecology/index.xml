@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Fire Ecology on Devan Allen McGranahan</title>
-		<link>//localhost:1313/tags/fire-ecology/</link>
+		<link>/tags/fire-ecology/</link>
 		<description>Recent content in Fire Ecology on Devan Allen McGranahan</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Sun, 22 Nov 2020 10:07:47 +0600</lastBuildDate>
 		
-			<atom:link href="//localhost:1313/tags/fire-ecology/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="/tags/fire-ecology/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Ecology of Fire-Dependent Ecosystems</title>
-				<link>//localhost:1313/blog/post-1/</link>
+				<link>/blog/post-1/</link>
 				<pubDate>Sun, 22 Nov 2020 10:07:47 +0600</pubDate>
-				<guid>//localhost:1313/blog/post-1/</guid>
+				<guid>/blog/post-1/</guid>
 				<description>&lt;p&gt;The fire ecology canon has another entry.&#xA;&lt;strong&gt;Ecology of Fire-Dependent Ecosystems:&lt;/strong&gt; &lt;em&gt;Wildland Fire Science, Policy, and Management&lt;/em&gt;&lt;br&gt;&#xA;A new textbook by Carissa Wonkka and myself is &lt;a href=&#34;https://www.routledge.com/Ecology-of-Fire-Dependent-Ecosystems-Wildland-Fire-Science-Policy-and/McGranahan-Wonkka/p/book/9781138597150&#34;&gt;now available for purchase&lt;/a&gt;.&#xA;Several nice folks have said a lot of nice things about it, so you should check it out!&lt;/p&gt;</description>
 			</item>
 	</channel>
