@@ -19,6 +19,11 @@ favicon = "icon.ico"
     [markup.goldmark.renderer]
       unsafe = true
 
+### from https://gohugo.io/host-and-deploy/deploy-to-netlify/
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
+    
 ############################# Plugins ##############################
 [params.plugins]
 
