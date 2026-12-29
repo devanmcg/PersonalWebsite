@@ -47,6 +47,8 @@ favicon = "icon.ico"
   URL = "plugins/search/mark.js"
   [[params.plugins.js]]
   URL = "plugins/search/search.js"
+  [[params.plugins.js]]
+  link = "plugins/lazy-loader.js"
 
 
 ############################## navigation ###############################
