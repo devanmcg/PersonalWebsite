@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>Devan Allen McGranahan</title>
+		<title>Liva | Personal blog template</title>
 		<link>/</link>
-		<description>Recent content on Devan Allen McGranahan</description>
+		<description>Recent content on Liva | Personal blog template</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
 		
@@ -18,13 +18,6 @@
 				<link>/about/2026-12-28-embers-of-insight/</link>
 				<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
 				<guid>/about/2026-12-28-embers-of-insight/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Embers of Insight</title>
-				<link>/blog/2026-12-28-embers-of-insight/</link>
-				<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>/blog/2026-12-28-embers-of-insight/</guid>
 				<description></description>
 			</item>
 			<item>

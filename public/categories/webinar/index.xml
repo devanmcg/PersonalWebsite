@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Webinar on Liva | Personal blog template</title>
+		<link>/categories/webinar/</link>
+		<description>Recent content in Webinar on Liva | Personal blog template</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 28 May 2025 10:07:47 +0600</lastBuildDate>
+		
+			<atom:link href="/categories/webinar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Embers of Insight: Patch-burn grazing 2.0</title>
+				<link>/blog/post-5/</link>
+				<pubDate>Wed, 28 May 2025 10:07:47 +0600</pubDate>
+				<guid>/blog/post-5/</guid>
+				<description>&lt;p&gt;I gave a webinar co-hosted by the Great Plains and Canada Prairies Fire Science Exchanges that is available on YouTube:&#xA;&lt;a href=&#34;https://youtu.be/Gk0BolUl1bc?si=RhsFUScc1TeYJCO6&#34;&gt;Patch-burn grazing 2.0: Benefits of prescribed fire for livestock production in the Northern Great Plains&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Benefits of patch-burning to the livestock producer</title>
+				<link>/blog/post-4/</link>
+				<pubDate>Tue, 08 Dec 2020 10:07:47 +0600</pubDate>
+				<guid>/blog/post-4/</guid>
+				<description>&lt;p&gt;I gave a presentation to the 2020 Nebraska Prescribed Fire Council meeting.&#xA;&lt;a href=&#34;https://github.com/devanmcg/PersonalWebsite/raw/main/public/images/NebraskaRxFireConference2020.pdf&#34;&gt;A &lt;tt&gt;.pdf&lt;/tt&gt; of this talk is available on GitHub&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

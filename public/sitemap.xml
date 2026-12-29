@@ -2,13 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>/</loc>
-    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>/about/2026-12-28-embers-of-insight/</loc>
     <lastmod>2026-12-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/blog/2026-12-28-embers-of-insight/</loc>
+    <loc>/</loc>
     <lastmod>2026-12-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>/categories/</loc>
