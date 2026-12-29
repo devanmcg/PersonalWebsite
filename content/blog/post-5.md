@@ -4,7 +4,7 @@ date: 2025-05-28T10:07:47+06:00
 draft: false
 
 # post thumb
-image: "images/post/embers.png"
+image: "images/post/post-5.jpg"
 
 # meta description
 description: "this is meta description"
